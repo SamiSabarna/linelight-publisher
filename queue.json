@@ -529,7 +529,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-11-29T10:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "Z2RDIeF48gM",
   "instagram_id": "",
   "meta": {
    "text": "ارفع رأسك… أجمل اللحظات ليست على الشاشة.",
@@ -551,7 +551,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "fails": {}
  },
  {
   "id": "en_copy",
