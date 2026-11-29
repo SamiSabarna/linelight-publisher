@@ -528,7 +528,7 @@
   "id": "ar_screen",
   "lang": "ar",
   "publish_at_utc": "2026-11-29T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "Z2RDIeF48gM",
   "instagram_id": "buffer:6b0bf7e3b0c89c1e6019e43d",
   "meta": {
@@ -552,7 +552,8 @@
     ]
    }
   },
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-11-29T10:01"
  },
  {
   "id": "en_copy",
