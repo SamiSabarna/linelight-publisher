@@ -151,7 +151,8 @@
    }
   },
   "fails": {},
-  "posted_at": "2026-11-26T23:01"
+  "posted_at": "2026-11-26T23:01",
+  "release_deleted": true
  },
  {
   "id": "ar_seed",
