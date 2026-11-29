@@ -592,7 +592,7 @@
   "id": "ar_copy",
   "lang": "ar",
   "publish_at_utc": "2026-11-29T14:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "-q3w5T3OkAY",
   "instagram_id": "buffer:6b0c301f3e3c740122b743b2",
   "meta": {
@@ -616,7 +616,8 @@
     ]
    }
   },
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-11-29T14:01"
  },
  {
   "id": "en_doors",
