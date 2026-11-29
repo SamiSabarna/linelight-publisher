@@ -624,7 +624,7 @@
   "id": "en_doors",
   "lang": "en",
   "publish_at_utc": "2026-11-29T17:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b0c5a52f3fb6202564d87ff",
   "meta": {
@@ -648,7 +648,8 @@
     ]
    }
   },
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-11-29T17:01"
  },
  {
   "id": "ar_doors",
