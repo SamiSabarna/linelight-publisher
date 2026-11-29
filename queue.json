@@ -657,7 +657,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-11-29T18:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "sPvGhx0FILs",
   "instagram_id": "",
   "meta": {
    "text": "تسعة وتسعون باباً مغلقاً… ويكفيك بابٌ واحد مفتوح.",
@@ -679,7 +679,8 @@
      "قوة داخلية"
     ]
    }
-  }
+  },
+  "fails": {}
  },
  {
   "id": "en_wellwater",
