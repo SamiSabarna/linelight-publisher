@@ -438,7 +438,8 @@
    }
   },
   "fails": {},
-  "posted_at": "2026-11-28T14:01"
+  "posted_at": "2026-11-28T14:01",
+  "release_deleted": true
  },
  {
   "id": "en_pawn",
