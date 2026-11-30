@@ -743,7 +743,8 @@
      "أهداف"
     ]
    }
-  }
+  },
+  "cover_ms": 6300
  },
  {
   "id": "en_ladder",
@@ -772,7 +773,8 @@
      "direction"
     ]
    }
-  }
+  },
+  "cover_ms": 10000
  },
  {
   "id": "ar_ladder",
@@ -801,7 +803,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 10000
  },
  {
   "id": "en_pushpull",
@@ -830,7 +833,8 @@
      "positivethinking"
     ]
    }
-  }
+  },
+  "cover_ms": 7300
  },
  {
   "id": "ar_pushpull",
@@ -859,7 +863,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7300
  },
  {
   "id": "en_focus",
@@ -888,7 +893,8 @@
      "productivity"
     ]
    }
-  }
+  },
+  "cover_ms": 9000
  },
  {
   "id": "ar_focus",
@@ -917,7 +923,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 9000
  },
  {
   "id": "en_snowflake",
@@ -946,7 +953,8 @@
      "selflove"
     ]
    }
-  }
+  },
+  "cover_ms": 7700
  },
  {
   "id": "ar_snowflake",
@@ -975,7 +983,8 @@
      "تقدير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7700
  },
  {
   "id": "en_tug",
@@ -1004,7 +1013,8 @@
      "growthmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 9500
  },
  {
   "id": "ar_tug",
@@ -1033,7 +1043,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 9500
  },
  {
   "id": "en_clap",
@@ -1062,7 +1073,8 @@
      "helpothers"
     ]
    }
-  }
+  },
+  "cover_ms": 7700
  },
  {
   "id": "ar_clap",
@@ -1091,7 +1103,8 @@
      "أخلاق"
     ]
    }
-  }
+  },
+  "cover_ms": 7700
  },
  {
   "id": "en_weeds",
@@ -1120,7 +1133,8 @@
      "mentalhealth"
     ]
    }
-  }
+  },
+  "cover_ms": 9500
  },
  {
   "id": "ar_weeds",
@@ -1149,7 +1163,8 @@
      "صحة نفسية"
     ]
    }
-  }
+  },
+  "cover_ms": 9500
  },
  {
   "id": "en_polish",
@@ -1178,7 +1193,8 @@
      "mentalstrength"
     ]
    }
-  }
+  },
+  "cover_ms": 7700
  },
  {
   "id": "ar_polish",
@@ -1207,7 +1223,8 @@
      "قوة داخلية"
     ]
    }
-  }
+  },
+  "cover_ms": 7700
  },
  {
   "id": "en_anchor",
@@ -1236,7 +1253,8 @@
      "mentalhealth"
     ]
    }
-  }
+  },
+  "cover_ms": 9500
  },
  {
   "id": "ar_compass",
@@ -1265,7 +1283,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "en_reroute",
@@ -1294,7 +1313,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 7900
  },
  {
   "id": "ar_reroute",
@@ -1323,7 +1343,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7900
  },
  {
   "id": "en_bucket",
@@ -1352,7 +1373,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 9700
  },
  {
   "id": "ar_anchor",
@@ -1381,7 +1403,8 @@
      "صحة نفسية"
     ]
    }
-  }
+  },
+  "cover_ms": 9500
  },
  {
   "id": "en_crane",
@@ -1410,7 +1433,8 @@
      "growthmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 5700
  },
  {
   "id": "ar_crane",
@@ -1439,7 +1463,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 5700
  },
  {
   "id": "en_battery",
@@ -1468,7 +1493,8 @@
      "worklifebalance"
     ]
    }
-  }
+  },
+  "cover_ms": 9500
  },
  {
   "id": "ar_battery",
@@ -1497,7 +1523,8 @@
      "عناية بالنفس"
     ]
    }
-  }
+  },
+  "cover_ms": 9500
  },
  {
   "id": "en_shoes",
@@ -1526,7 +1553,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "ar_shoes",
@@ -1555,7 +1583,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "en_echo",
@@ -1584,7 +1613,8 @@
      "helpothers"
     ]
    }
-  }
+  },
+  "cover_ms": 9500
  },
  {
   "id": "ar_echo",
@@ -1613,7 +1643,8 @@
      "أخلاق"
     ]
    }
-  }
+  },
+  "cover_ms": 9500
  },
  {
   "id": "en_seesaw",
@@ -1642,7 +1673,8 @@
      "worklifebalance"
     ]
    }
-  }
+  },
+  "cover_ms": 9100
  },
  {
   "id": "ar_seesaw",
@@ -1671,7 +1703,8 @@
      "عناية بالنفس"
     ]
    }
-  }
+  },
+  "cover_ms": 9100
  },
  {
   "id": "en_against",
@@ -1700,7 +1733,8 @@
      "selflove"
     ]
    }
-  }
+  },
+  "cover_ms": 9500
  },
  {
   "id": "ar_against",
@@ -1729,7 +1763,8 @@
      "تقدير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 9500
  },
  {
   "id": "en_chain",
@@ -1758,7 +1793,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 7700
  },
  {
   "id": "ar_chain",
@@ -1787,7 +1823,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7700
  },
  {
   "id": "en_snowball",
@@ -1816,7 +1853,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 9100
  },
  {
   "id": "ar_snowball",
@@ -1845,7 +1883,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 9100
  },
  {
   "id": "en_iceberg",
@@ -1874,7 +1913,8 @@
      "successmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "ar_iceberg",
@@ -1903,7 +1943,8 @@
      "النجاح"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "en_kite",
@@ -1932,7 +1973,8 @@
      "mentalstrength"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "ar_kite",
@@ -1961,7 +2003,8 @@
      "قوة داخلية"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "en_pebble",
@@ -1990,7 +2033,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 9500
  },
  {
   "id": "ar_pebble",
@@ -2019,7 +2063,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 9500
  },
  {
   "id": "en_unlocked",
@@ -2048,7 +2093,8 @@
      "selfbelief"
     ]
    }
-  }
+  },
+  "cover_ms": 7400
  },
  {
   "id": "ar_unlocked",
@@ -2077,7 +2123,8 @@
      "ثقة بالنفس"
     ]
    }
-  }
+  },
+  "cover_ms": 7400
  },
  {
   "id": "en_plane",
@@ -2106,7 +2153,8 @@
      "mentalstrength"
     ]
    }
-  }
+  },
+  "cover_ms": 6700
  },
  {
   "id": "ar_plane",
@@ -2135,7 +2183,8 @@
      "قوة داخلية"
     ]
    }
-  }
+  },
+  "cover_ms": 6700
  },
  {
   "id": "en_puzzle",
@@ -2164,7 +2213,8 @@
      "growthmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "ar_puzzle",
@@ -2193,7 +2243,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "en_lighthouse",
@@ -2222,7 +2273,8 @@
      "selflove"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "ar_lighthouse",
@@ -2251,7 +2303,8 @@
      "تقدير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "en_drip",
@@ -2280,7 +2333,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 9100
  },
  {
   "id": "ar_drip",
@@ -2309,7 +2363,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 9100
  },
  {
   "id": "en_shadow",
@@ -2338,7 +2393,8 @@
      "growthmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 9100
  },
  {
   "id": "ar_shadow",
@@ -2367,7 +2423,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 9100
  },
  {
   "id": "en_storm",
@@ -2396,7 +2453,8 @@
      "mentalstrength"
     ]
    }
-  }
+  },
+  "cover_ms": 9100
  },
  {
   "id": "ar_storm",
@@ -2425,7 +2483,8 @@
      "قوة داخلية"
     ]
    }
-  }
+  },
+  "cover_ms": 9100
  },
  {
   "id": "en_mask",
@@ -2454,7 +2513,8 @@
      "selflove"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "ar_mask",
@@ -2483,7 +2543,8 @@
      "تقدير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "en_key",
@@ -2512,7 +2573,8 @@
      "mindset"
     ]
    }
-  }
+  },
+  "cover_ms": 9100
  },
  {
   "id": "ar_key",
@@ -2541,7 +2603,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 9100
  },
  {
   "id": "en_bench",
@@ -2570,7 +2633,8 @@
      "worklifebalance"
     ]
    }
-  }
+  },
+  "cover_ms": 5200
  },
  {
   "id": "ar_bench",
@@ -2599,7 +2663,8 @@
      "عناية بالنفس"
     ]
    }
-  }
+  },
+  "cover_ms": 5200
  },
  {
   "id": "en_rope",
@@ -2628,7 +2693,8 @@
      "productivity"
     ]
    }
-  }
+  },
+  "cover_ms": 9300
  },
  {
   "id": "ar_rope",
@@ -2657,7 +2723,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 9300
  },
  {
   "id": "en_sculpt",
@@ -2686,7 +2753,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "ar_sculpt",
@@ -2715,7 +2783,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "en_pace",
@@ -2744,7 +2813,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 9500
  },
  {
   "id": "ar_pace",
@@ -2773,7 +2843,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 9500
  },
  {
   "id": "en_pull",
@@ -2802,7 +2873,8 @@
      "helpothers"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "ar_pull",
@@ -2831,7 +2903,8 @@
      "أخلاق"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "en_fog",
@@ -2860,7 +2933,8 @@
      "mentalstrength"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "ar_fog",
@@ -2889,7 +2963,8 @@
      "قوة داخلية"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "en_crack",
@@ -2918,7 +2993,8 @@
      "mentalstrength"
     ]
    }
-  }
+  },
+  "cover_ms": 8700
  },
  {
   "id": "ar_crack",
@@ -2947,7 +3023,8 @@
      "قوة داخلية"
     ]
    }
-  }
+  },
+  "cover_ms": 8700
  },
  {
   "id": "en_spark",
@@ -2976,7 +3053,8 @@
      "goals"
     ]
    }
-  }
+  },
+  "cover_ms": 7200
  },
  {
   "id": "ar_spark",
@@ -3005,7 +3083,8 @@
      "أهداف"
     ]
    }
-  }
+  },
+  "cover_ms": 7200
  },
  {
   "id": "en_gap",
@@ -3034,7 +3113,8 @@
      "selfbelief"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "ar_gap",
@@ -3063,7 +3143,8 @@
      "ثقة بالنفس"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "en_pot",
@@ -3092,7 +3173,8 @@
      "growthmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 7300
  },
  {
   "id": "ar_pot",
@@ -3121,7 +3203,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7300
  },
  {
   "id": "en_stone",
@@ -3150,7 +3233,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 8200
  },
  {
   "id": "ar_stone",
@@ -3179,7 +3263,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8200
  },
  {
   "id": "en_lantern",
@@ -3208,7 +3293,8 @@
      "goals"
     ]
    }
-  }
+  },
+  "cover_ms": 8000
  },
  {
   "id": "ar_lantern",
@@ -3237,7 +3323,8 @@
      "أهداف"
     ]
    }
-  }
+  },
+  "cover_ms": 8000
  },
  {
   "id": "en_nail",
@@ -3266,7 +3353,8 @@
      "productivity"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "ar_nail",
@@ -3295,7 +3383,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "en_ice",
@@ -3324,7 +3413,8 @@
      "helpothers"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "ar_ice",
@@ -3353,7 +3443,8 @@
      "أخلاق"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "en_knot",
@@ -3382,7 +3473,8 @@
      "growthmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 7900
  },
  {
   "id": "ar_knot",
@@ -3411,7 +3503,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7900
  },
  {
   "id": "en_books",
@@ -3440,7 +3533,8 @@
      "booklover"
     ]
    }
-  }
+  },
+  "cover_ms": 7200
  },
  {
   "id": "ar_books",
@@ -3469,7 +3563,8 @@
      "كتب"
     ]
    }
-  }
+  },
+  "cover_ms": 7200
  },
  {
   "id": "en_cairn",
@@ -3498,7 +3593,8 @@
      "mindfulness"
     ]
    }
-  }
+  },
+  "cover_ms": 6900
  },
  {
   "id": "ar_cairn",
@@ -3527,7 +3623,8 @@
      "راحة البال"
     ]
    }
-  }
+  },
+  "cover_ms": 6900
  },
  {
   "id": "en_busstop",
@@ -3556,7 +3653,8 @@
      "goals"
     ]
    }
-  }
+  },
+  "cover_ms": 9100
  },
  {
   "id": "ar_busstop",
@@ -3585,7 +3683,8 @@
      "أهداف"
     ]
    }
-  }
+  },
+  "cover_ms": 9100
  },
  {
   "id": "en_needle",
@@ -3614,7 +3713,8 @@
      "growthmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "ar_needle",
@@ -3643,7 +3743,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "en_page",
@@ -3672,7 +3773,8 @@
      "morningmotivation"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "ar_page",
@@ -3701,7 +3803,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "en_lens",
@@ -3730,7 +3833,8 @@
      "productivity"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "ar_lens",
@@ -3759,7 +3863,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "en_glass",
@@ -3788,7 +3893,8 @@
      "mentalhealth"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "ar_glass",
@@ -3817,7 +3923,8 @@
      "صحة نفسية"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "en_zigzag",
@@ -3846,7 +3953,8 @@
      "growthmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "ar_zigzag",
@@ -3875,7 +3983,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "en_kintsugi",
@@ -3904,7 +4013,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "ar_kintsugi",
@@ -3933,7 +4043,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "en_jar",
@@ -3962,7 +4073,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "ar_jar",
@@ -3991,7 +4103,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "en_stillwater",
@@ -4020,7 +4133,8 @@
      "mindfulness"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "ar_stillwater",
@@ -4049,7 +4163,8 @@
      "راحة البال"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "en_bloom",
@@ -4078,7 +4193,8 @@
      "growthmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 6500
  },
  {
   "id": "ar_bloom",
@@ -4107,7 +4223,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 6500
  },
  {
   "id": "en_monster",
@@ -4136,7 +4253,8 @@
      "selfbelief"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "ar_monster",
@@ -4165,7 +4283,8 @@
      "ثقة بالنفس"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "en_beside",
@@ -4194,7 +4313,8 @@
      "helpothers"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "ar_beside",
@@ -4223,7 +4343,8 @@
      "أخلاق"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "en_gears",
@@ -4252,7 +4373,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "ar_gears",
@@ -4281,7 +4403,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "en_mirror",
@@ -4310,7 +4433,8 @@
      "selfcompassion"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "ar_mirror",
@@ -4339,7 +4463,8 @@
      "تقدير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "en_castle",
@@ -4368,7 +4493,8 @@
      "mentalstrength"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "ar_castle",
@@ -4397,7 +4523,8 @@
      "قوة داخلية"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "en_window",
@@ -4426,7 +4553,8 @@
      "growthmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 8700
  },
  {
   "id": "ar_window",
@@ -4455,7 +4583,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8700
  },
  {
   "id": "en_ripple",
@@ -4484,7 +4613,8 @@
      "helpothers"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "ar_ripple",
@@ -4513,7 +4643,8 @@
      "أخلاق"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "en_bend",
@@ -4542,7 +4673,8 @@
      "mentalstrength"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "ar_bend",
@@ -4571,7 +4703,8 @@
      "قوة داخلية"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "en_trail",
@@ -4600,7 +4733,8 @@
      "goals"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "ar_trail",
@@ -4629,7 +4763,8 @@
      "أهداف"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "en_glasses",
@@ -4658,7 +4793,8 @@
      "positivethinking"
     ]
    }
-  }
+  },
+  "cover_ms": 7900
  },
  {
   "id": "ar_glasses",
@@ -4687,7 +4823,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7900
  },
  {
   "id": "en_call",
@@ -4716,7 +4853,8 @@
      "gratitude"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "ar_call",
@@ -4745,7 +4883,8 @@
      "العائلة"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "en_feathers",
@@ -4774,7 +4913,8 @@
      "communication"
     ]
    }
-  }
+  },
+  "cover_ms": 2600
  },
  {
   "id": "ar_feathers",
@@ -4803,7 +4943,8 @@
      "اللطف"
     ]
    }
-  }
+  },
+  "cover_ms": 2600
  },
  {
   "id": "en_stars",
@@ -4832,7 +4973,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "ar_stars",
@@ -4861,7 +5003,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "en_ideas",
@@ -4890,7 +5033,8 @@
      "goals"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "ar_ideas",
@@ -4919,7 +5063,8 @@
      "أهداف"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "en_cocoon",
@@ -4948,7 +5093,8 @@
      "growthmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "ar_cocoon",
@@ -4977,7 +5123,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "en_finish",
@@ -5006,7 +5153,8 @@
      "mindfulliving"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "ar_finish",
@@ -5035,7 +5183,8 @@
      "راحة البال"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "en_eraser",
@@ -5064,7 +5213,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "ar_eraser",
@@ -5093,7 +5243,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "en_wheel",
@@ -5122,7 +5273,8 @@
      "productivity"
     ]
    }
-  }
+  },
+  "cover_ms": 8700
  },
  {
   "id": "ar_wheel",
@@ -5151,7 +5303,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8700
  },
  {
   "id": "en_inner",
@@ -5180,7 +5333,8 @@
      "selflove"
     ]
    }
-  }
+  },
+  "cover_ms": 5200
  },
  {
   "id": "ar_inner",
@@ -5209,7 +5363,8 @@
      "تقدير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 5200
  },
  {
   "id": "en_dandelion",
@@ -5238,7 +5393,8 @@
      "goals"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "ar_dandelion",
@@ -5267,7 +5423,8 @@
      "أهداف"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "en_twopots",
@@ -5296,7 +5453,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 6900
  },
  {
   "id": "ar_twopots",
@@ -5325,7 +5483,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 6900
  },
  {
   "id": "en_archer",
@@ -5354,7 +5513,8 @@
      "direction"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "ar_archer",
@@ -5383,7 +5543,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "en_tide",
@@ -5412,7 +5573,8 @@
      "growthmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 8600
  },
  {
   "id": "ar_tide",
@@ -5441,7 +5603,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8600
  },
  {
   "id": "en_buoy",
@@ -5470,7 +5633,8 @@
      "selfbelief"
     ]
    }
-  }
+  },
+  "cover_ms": 8700
  },
  {
   "id": "ar_buoy",
@@ -5499,7 +5663,8 @@
      "ثقة بالنفس"
     ]
    }
-  }
+  },
+  "cover_ms": 8700
  },
  {
   "id": "en_escalator",
@@ -5528,7 +5693,8 @@
      "successmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 8700
  },
  {
   "id": "ar_escalator",
@@ -5557,7 +5723,8 @@
      "النجاح"
     ]
    }
-  }
+  },
+  "cover_ms": 8700
  },
  {
   "id": "en_web",
@@ -5586,7 +5753,8 @@
      "mentalstrength"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "ar_web",
@@ -5615,7 +5783,8 @@
      "قوة داخلية"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "en_wick",
@@ -5644,7 +5813,8 @@
      "worklifebalance"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "ar_wick",
@@ -5673,7 +5843,8 @@
      "عناية بالنفس"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "en_treetop",
@@ -5702,7 +5873,8 @@
      "positivethinking"
     ]
    }
-  }
+  },
+  "cover_ms": 6400
  },
  {
   "id": "ar_treetop",
@@ -5731,7 +5903,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 6400
  },
  {
   "id": "en_jenga",
@@ -5760,7 +5933,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "ar_jenga",
@@ -5789,7 +5963,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "en_train",
@@ -5818,7 +5993,8 @@
      "successmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "ar_train",
@@ -5847,7 +6023,8 @@
      "النجاح"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "en_starfish",
@@ -5876,7 +6053,8 @@
      "helpothers"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "ar_starfish",
@@ -5905,7 +6083,8 @@
      "أخلاق"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "en_company",
@@ -5934,7 +6113,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "ar_company",
@@ -5963,7 +6143,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "en_breathe",
@@ -5992,7 +6173,8 @@
      "mindfulness"
     ]
    }
-  }
+  },
+  "cover_ms": 4200
  },
  {
   "id": "ar_breathe",
@@ -6021,7 +6203,8 @@
      "راحة البال"
     ]
    }
-  }
+  },
+  "cover_ms": 4200
  },
  {
   "id": "en_row",
@@ -6050,7 +6233,8 @@
      "collaboration"
     ]
    }
-  }
+  },
+  "cover_ms": 8700
  },
  {
   "id": "ar_row",
@@ -6079,7 +6263,8 @@
      "تعاون"
     ]
    }
-  }
+  },
+  "cover_ms": 8700
  },
  {
   "id": "en_fledgling",
@@ -6108,7 +6293,8 @@
      "mentalstrength"
     ]
    }
-  }
+  },
+  "cover_ms": 8700
  },
  {
   "id": "ar_fledgling",
@@ -6137,7 +6323,8 @@
      "قوة داخلية"
     ]
    }
-  }
+  },
+  "cover_ms": 8700
  },
  {
   "id": "en_autumn",
@@ -6166,7 +6353,8 @@
      "mentalhealth"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "ar_autumn",
@@ -6195,7 +6383,8 @@
      "صحة نفسية"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "en_tomorrow",
@@ -6224,7 +6413,8 @@
      "goals"
     ]
    }
-  }
+  },
+  "cover_ms": 5100
  },
  {
   "id": "ar_tomorrow",
@@ -6253,7 +6443,8 @@
      "أهداف"
     ]
    }
-  }
+  },
+  "cover_ms": 5100
  },
  {
   "id": "en_river",
@@ -6282,7 +6473,8 @@
      "positivethinking"
     ]
    }
-  }
+  },
+  "cover_ms": 5400
  },
  {
   "id": "ar_river",
@@ -6311,7 +6503,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 5400
  },
  {
   "id": "en_connect",
@@ -6340,7 +6533,8 @@
      "community"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "ar_connect",
@@ -6369,7 +6563,8 @@
      "الأخوة"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "en_swing",
@@ -6398,7 +6593,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "ar_swing",
@@ -6427,7 +6623,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "en_sorry",
@@ -6456,7 +6653,8 @@
      "innerstrength"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "ar_sorry",
@@ -6485,7 +6683,8 @@
      "أخلاق"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "en_wheat",
@@ -6514,7 +6713,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "ar_wheat",
@@ -6543,7 +6743,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "en_hello",
@@ -6572,7 +6773,8 @@
      "community"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "ar_hello",
@@ -6601,7 +6803,8 @@
      "الأخوة"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "en_marks",
@@ -6630,7 +6833,8 @@
      "growthmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "ar_marks",
@@ -6659,7 +6863,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "en_share",
@@ -6688,7 +6893,8 @@
      "collaboration"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "ar_share",
@@ -6717,7 +6923,8 @@
      "تعاون"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "en_flame",
@@ -6746,7 +6953,8 @@
      "growthmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 6700
  },
  {
   "id": "ar_flame",
@@ -6775,7 +6983,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 6700
  },
  {
   "id": "en_listen",
@@ -6804,7 +7013,8 @@
      "community"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "ar_listen",
@@ -6833,7 +7043,8 @@
      "الأخوة"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "en_path",
@@ -6862,7 +7073,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "ar_path",
@@ -6891,7 +7103,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "en_bounce",
@@ -6920,7 +7133,8 @@
      "mentalstrength"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "ar_bounce",
@@ -6949,7 +7163,8 @@
      "قوة داخلية"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "en_canvas",
@@ -6978,7 +7193,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "ar_canvas",
@@ -7007,7 +7223,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "en_firststep",
@@ -7036,7 +7253,8 @@
      "goals"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "ar_firststep",
@@ -7065,7 +7283,8 @@
      "أهداف"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "en_barrel",
@@ -7094,7 +7313,8 @@
      "worklifebalance"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "ar_barrel",
@@ -7123,7 +7343,8 @@
      "عناية بالنفس"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "en_axe",
@@ -7152,7 +7373,8 @@
      "booklover"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "ar_axe",
@@ -7181,7 +7403,8 @@
      "كتب"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "en_holder",
@@ -7210,7 +7433,8 @@
      "mindset"
     ]
    }
-  }
+  },
+  "cover_ms": 7900
  },
  {
   "id": "ar_holder",
@@ -7239,7 +7463,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7900
  },
  {
   "id": "en_snow",
@@ -7268,7 +7493,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "ar_snow",
@@ -7297,7 +7523,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8900
  },
  {
   "id": "en_boundary",
@@ -7326,7 +7553,8 @@
      "selfcompassion"
     ]
    }
-  }
+  },
+  "cover_ms": 6100
  },
  {
   "id": "ar_boundary",
@@ -7355,7 +7583,8 @@
      "تقدير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 6100
  },
  {
   "id": "en_hose",
@@ -7384,7 +7613,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "ar_hose",
@@ -7413,7 +7643,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "en_oldself",
@@ -7442,7 +7673,8 @@
      "growthmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 7600
  },
  {
   "id": "ar_oldself",
@@ -7471,7 +7703,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7600
  },
  {
   "id": "en_compost",
@@ -7500,7 +7733,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 7100
  },
  {
   "id": "ar_compost",
@@ -7529,7 +7763,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7100
  },
  {
   "id": "en_butterfly",
@@ -7558,7 +7793,8 @@
      "mindfulness"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "ar_butterfly",
@@ -7587,7 +7823,8 @@
      "راحة البال"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "en_thrown",
@@ -7616,7 +7853,8 @@
      "mentalstrength"
     ]
    }
-  }
+  },
+  "cover_ms": 7700
  },
  {
   "id": "ar_thrown",
@@ -7645,7 +7883,8 @@
      "قوة داخلية"
     ]
    }
-  }
+  },
+  "cover_ms": 7700
  },
  {
   "id": "en_moon",
@@ -7674,7 +7913,8 @@
      "selfcompassion"
     ]
    }
-  }
+  },
+  "cover_ms": 7900
  },
  {
   "id": "ar_moon",
@@ -7703,7 +7943,8 @@
      "تقدير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7900
  },
  {
   "id": "en_soup",
@@ -7732,7 +7973,8 @@
      "collaboration"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "ar_soup",
@@ -7761,7 +8003,8 @@
      "تعاون"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "en_blessings",
@@ -7790,7 +8033,8 @@
      "mindset"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "ar_blessings",
@@ -7819,7 +8063,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "en_puddle",
@@ -7848,7 +8093,8 @@
      "positivethinking"
     ]
    }
-  }
+  },
+  "cover_ms": 7900
  },
  {
   "id": "ar_puddle",
@@ -7877,7 +8123,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7900
  },
  {
   "id": "en_shortcut",
@@ -7906,7 +8153,8 @@
      "successmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "ar_shortcut",
@@ -7935,7 +8183,8 @@
      "النجاح"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "en_letter",
@@ -7964,7 +8213,8 @@
      "direction"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "ar_letter",
@@ -7993,7 +8243,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "en_logs",
@@ -8022,7 +8273,8 @@
      "community"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "ar_logs",
@@ -8051,7 +8303,8 @@
      "الأخوة"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "en_fence",
@@ -8080,7 +8333,8 @@
      "successmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "ar_fence",
@@ -8109,7 +8363,8 @@
      "النجاح"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "en_learn",
@@ -8138,7 +8393,8 @@
      "booklover"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "ar_learn",
@@ -8167,7 +8423,8 @@
      "كتب"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "en_piggyback",
@@ -8196,7 +8453,8 @@
      "gratitude"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "ar_piggyback",
@@ -8225,7 +8483,8 @@
      "العائلة"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "en_judge",
@@ -8254,7 +8513,8 @@
      "helpothers"
     ]
    }
-  }
+  },
+  "cover_ms": 8700
  },
  {
   "id": "ar_judge",
@@ -8283,7 +8543,8 @@
      "أخلاق"
     ]
    }
-  }
+  },
+  "cover_ms": 8700
  },
  {
   "id": "en_doorstep",
@@ -8312,7 +8573,8 @@
      "worklifebalance"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "ar_doorstep",
@@ -8341,7 +8603,8 @@
      "عناية بالنفس"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "en_redlight",
@@ -8370,7 +8633,8 @@
      "growthmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 8700
  },
  {
   "id": "ar_redlight",
@@ -8399,7 +8663,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8700
  },
  {
   "id": "en_gift",
@@ -8428,7 +8693,8 @@
      "positivethinking"
     ]
    }
-  }
+  },
+  "cover_ms": 7900
  },
  {
   "id": "ar_gift",
@@ -8457,7 +8723,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7900
  },
  {
   "id": "en_whisper",
@@ -8486,7 +8753,8 @@
      "communication"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "ar_whisper",
@@ -8515,7 +8783,8 @@
      "اللطف"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "en_scale",
@@ -8544,7 +8813,8 @@
      "lifelessons"
     ]
    }
-  }
+  },
+  "cover_ms": 7900
  },
  {
   "id": "ar_scale",
@@ -8573,7 +8843,8 @@
      "دروس الحياة"
     ]
    }
-  }
+  },
+  "cover_ms": 7900
  },
  {
   "id": "en_trophy",
@@ -8602,7 +8873,8 @@
      "growthmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "ar_trophy",
@@ -8631,7 +8903,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8500
  },
  {
   "id": "en_mooring",
@@ -8660,7 +8933,8 @@
      "mentalstrength"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "ar_mooring",
@@ -8689,7 +8963,8 @@
      "قوة داخلية"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "en_wither",
@@ -8718,7 +8993,8 @@
      "communication"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "ar_wither",
@@ -8747,7 +9023,8 @@
      "اللطف"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "en_fork",
@@ -8776,7 +9053,8 @@
      "selfbelief"
     ]
    }
-  }
+  },
+  "cover_ms": 10000
  },
  {
   "id": "ar_fork",
@@ -8805,7 +9083,8 @@
      "ثقة بالنفس"
     ]
    }
-  }
+  },
+  "cover_ms": 10000
  },
  {
   "id": "en_domino",
@@ -8834,7 +9113,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "ar_domino",
@@ -8863,7 +9143,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 8300
  },
  {
   "id": "en_rocks",
@@ -8892,7 +9173,8 @@
      "productivity"
     ]
    }
-  }
+  },
+  "cover_ms": 9500
  },
  {
   "id": "ar_rocks",
@@ -8921,7 +9203,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 9500
  },
  {
   "id": "en_candles",
@@ -8950,7 +9233,8 @@
      "helpothers"
     ]
    }
-  }
+  },
+  "cover_ms": 9300
  },
  {
   "id": "ar_candles",
@@ -8979,7 +9263,8 @@
      "أخلاق"
     ]
    }
-  }
+  },
+  "cover_ms": 9300
  },
  {
   "id": "en_bridge",
@@ -9008,7 +9293,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 10000
  },
  {
   "id": "ar_bridge",
@@ -9037,7 +9323,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 10000
  },
  {
   "id": "en_hourglass",
@@ -9066,7 +9353,8 @@
      "goals"
     ]
    }
-  }
+  },
+  "cover_ms": 9700
  },
  {
   "id": "ar_hourglass",
@@ -9095,7 +9383,8 @@
      "أهداف"
     ]
    }
-  }
+  },
+  "cover_ms": 9700
  },
  {
   "id": "en_footprints",
@@ -9124,7 +9413,8 @@
      "mindset"
     ]
    }
-  }
+  },
+  "cover_ms": 7000
  },
  {
   "id": "ar_footprints",
@@ -9153,7 +9443,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7000
  },
  {
   "id": "en_compass",
@@ -9182,7 +9473,8 @@
      "direction"
     ]
    }
-  }
+  },
+  "cover_ms": 8100
  },
  {
   "id": "ar_bucket",
@@ -9211,7 +9503,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 9700
  },
  {
   "id": "en_umbrella",
@@ -9240,7 +9533,8 @@
      "helpothers"
     ]
    }
-  }
+  },
+  "cover_ms": 9100
  },
  {
   "id": "ar_umbrella",
@@ -9269,7 +9563,8 @@
      "أخلاق"
     ]
    }
-  }
+  },
+  "cover_ms": 9100
  },
  {
   "id": "en_fall",
@@ -9298,7 +9593,8 @@
      "mentalstrength"
     ]
    }
-  }
+  },
+  "cover_ms": 9700
  },
  {
   "id": "ar_fall",
@@ -9327,7 +9623,8 @@
      "قوة داخلية"
     ]
    }
-  }
+  },
+  "cover_ms": 9700
  },
  {
   "id": "en_plates",
@@ -9356,7 +9653,8 @@
      "productivity"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "ar_plates",
@@ -9385,7 +9683,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "en_paperboat",
@@ -9414,7 +9713,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "ar_paperboat",
@@ -9443,7 +9743,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "en_sideways",
@@ -9472,7 +9773,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 7700
  },
  {
   "id": "ar_sideways",
@@ -9501,7 +9803,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7700
  },
  {
   "id": "en_kettle",
@@ -9530,7 +9833,8 @@
      "growthmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 7700
  },
  {
   "id": "ar_kettle",
@@ -9559,7 +9863,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7700
  },
  {
   "id": "en_steplights",
@@ -9588,7 +9893,8 @@
      "goals"
     ]
    }
-  }
+  },
+  "cover_ms": 7300
  },
  {
   "id": "ar_steplights",
@@ -9617,7 +9923,8 @@
      "أهداف"
     ]
    }
-  }
+  },
+  "cover_ms": 7300
  },
  {
   "id": "en_yoyo",
@@ -9646,7 +9953,8 @@
      "mentalstrength"
     ]
    }
-  }
+  },
+  "cover_ms": 7900
  },
  {
   "id": "ar_yoyo",
@@ -9675,7 +9983,8 @@
      "قوة داخلية"
     ]
    }
-  }
+  },
+  "cover_ms": 7900
  },
  {
   "id": "en_goldpan",
@@ -9704,7 +10013,8 @@
      "positivethinking"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "ar_goldpan",
@@ -9733,7 +10043,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "en_balloon",
@@ -9762,7 +10073,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "ar_balloon",
@@ -9791,7 +10103,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "en_handprint",
@@ -9820,7 +10133,8 @@
      "direction"
     ]
    }
-  }
+  },
+  "cover_ms": 7900
  },
  {
   "id": "ar_handprint",
@@ -9849,7 +10163,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7900
  },
  {
   "id": "en_meltwater",
@@ -9878,7 +10193,8 @@
      "growthmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "ar_meltwater",
@@ -9907,7 +10223,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "en_hinge",
@@ -9936,7 +10253,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 7700
  },
  {
   "id": "ar_hinge",
@@ -9965,7 +10283,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7700
  },
  {
   "id": "en_roots",
@@ -9994,7 +10313,8 @@
      "productivity"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "ar_roots",
@@ -10023,7 +10343,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "en_bicycle",
@@ -10052,7 +10373,8 @@
      "selfbelief"
     ]
    }
-  }
+  },
+  "cover_ms": 5600
  },
  {
   "id": "ar_bicycle",
@@ -10081,7 +10403,8 @@
      "ثقة بالنفس"
     ]
    }
-  }
+  },
+  "cover_ms": 5600
  },
  {
   "id": "en_arch",
@@ -10110,7 +10433,8 @@
      "collaboration"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "ar_arch",
@@ -10139,7 +10463,8 @@
      "تعاون"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "en_stool",
@@ -10168,7 +10493,8 @@
      "worklifebalance"
     ]
    }
-  }
+  },
+  "cover_ms": 7300
  },
  {
   "id": "ar_stool",
@@ -10197,7 +10523,8 @@
      "عناية بالنفس"
     ]
    }
-  }
+  },
+  "cover_ms": 7300
  },
  {
   "id": "en_wipe",
@@ -10226,7 +10553,8 @@
      "positivethinking"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "ar_wipe",
@@ -10255,7 +10583,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "en_skipstone",
@@ -10284,7 +10613,8 @@
      "direction"
     ]
    }
-  }
+  },
+  "cover_ms": 5600
  },
  {
   "id": "ar_skipstone",
@@ -10313,7 +10643,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 5600
  },
  {
   "id": "en_clay",
@@ -10342,7 +10673,8 @@
      "mindfulness"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "ar_clay",
@@ -10371,7 +10703,8 @@
      "راحة البال"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "en_stretch",
@@ -10400,7 +10733,8 @@
      "growthmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 7300
  },
  {
   "id": "ar_stretch",
@@ -10429,7 +10763,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7300
  },
  {
   "id": "en_forest",
@@ -10458,7 +10793,8 @@
      "goals"
     ]
    }
-  }
+  },
+  "cover_ms": 7700
  },
  {
   "id": "ar_forest",
@@ -10487,7 +10823,8 @@
      "أهداف"
     ]
    }
-  }
+  },
+  "cover_ms": 7700
  },
  {
   "id": "en_lawn",
@@ -10516,7 +10853,8 @@
      "growthmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "ar_lawn",
@@ -10545,7 +10883,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "en_props",
@@ -10574,7 +10913,8 @@
      "character"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "ar_props",
@@ -10603,7 +10943,8 @@
      "أخلاق"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "en_cloud",
@@ -10632,7 +10973,8 @@
      "positivethinking"
     ]
    }
-  }
+  },
+  "cover_ms": 7300
  },
  {
   "id": "ar_cloud",
@@ -10661,7 +11003,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7300
  },
  {
   "id": "en_feedback",
@@ -10690,7 +11033,8 @@
      "booklover"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "ar_feedback",
@@ -10719,7 +11063,8 @@
      "كتب"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "en_litter",
@@ -10748,7 +11093,8 @@
      "helpothers"
     ]
    }
-  }
+  },
+  "cover_ms": 7700
  },
  {
   "id": "ar_litter",
@@ -10777,7 +11123,8 @@
      "أخلاق"
     ]
    }
-  }
+  },
+  "cover_ms": 7700
  },
  {
   "id": "en_sand",
@@ -10806,7 +11153,8 @@
      "mentalhealth"
     ]
    }
-  }
+  },
+  "cover_ms": 7300
  },
  {
   "id": "ar_sand",
@@ -10835,7 +11183,8 @@
      "صحة نفسية"
     ]
    }
-  }
+  },
+  "cover_ms": 7300
  },
  {
   "id": "en_measure",
@@ -10864,7 +11213,8 @@
      "character"
     ]
    }
-  }
+  },
+  "cover_ms": 7300
  },
  {
   "id": "ar_measure",
@@ -10893,7 +11243,8 @@
      "أخلاق"
     ]
    }
-  }
+  },
+  "cover_ms": 7300
  },
  {
   "id": "en_firefly",
@@ -10922,7 +11273,8 @@
      "mindfulliving"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "ar_firefly",
@@ -10951,7 +11303,8 @@
      "راحة البال"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "en_cards",
@@ -10980,7 +11333,8 @@
      "community"
     ]
    }
-  }
+  },
+  "cover_ms": 4300
  },
  {
   "id": "ar_cards",
@@ -11009,7 +11363,8 @@
      "الأخوة"
     ]
    }
-  }
+  },
+  "cover_ms": 4300
  },
  {
   "id": "en_kick",
@@ -11038,7 +11393,8 @@
      "mindfulness"
     ]
    }
-  }
+  },
+  "cover_ms": 7300
  },
  {
   "id": "ar_kick",
@@ -11067,7 +11423,8 @@
      "راحة البال"
     ]
    }
-  }
+  },
+  "cover_ms": 7300
  },
  {
   "id": "en_bowl",
@@ -11096,7 +11453,8 @@
      "helpothers"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "ar_bowl",
@@ -11125,7 +11483,8 @@
      "أخلاق"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "en_cup",
@@ -11154,7 +11513,8 @@
      "worklifebalance"
     ]
    }
-  }
+  },
+  "cover_ms": 7300
  },
  {
   "id": "ar_cup",
@@ -11183,7 +11543,8 @@
      "عناية بالنفس"
     ]
    }
-  }
+  },
+  "cover_ms": 7300
  },
  {
   "id": "en_handshake",
@@ -11212,7 +11573,8 @@
      "growthmindset"
     ]
    }
-  }
+  },
+  "cover_ms": 7900
  },
  {
   "id": "ar_handshake",
@@ -11241,7 +11603,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7900
  },
  {
   "id": "en_elder",
@@ -11270,7 +11633,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 7900
  },
  {
   "id": "ar_elder",
@@ -11299,7 +11663,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7900
  },
  {
   "id": "en_notice",
@@ -11328,7 +11693,8 @@
      "mindfulness"
     ]
    }
-  }
+  },
+  "cover_ms": 7300
  },
  {
   "id": "ar_notice",
@@ -11357,7 +11723,8 @@
      "راحة البال"
     ]
    }
-  }
+  },
+  "cover_ms": 7300
  },
  {
   "id": "en_rust",
@@ -11386,7 +11753,8 @@
      "selfgrowth"
     ]
    }
-  }
+  },
+  "cover_ms": 7700
  },
  {
   "id": "ar_rust",
@@ -11415,7 +11783,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7700
  },
  {
   "id": "en_thanks",
@@ -11444,7 +11813,8 @@
      "mindset"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "ar_thanks",
@@ -11473,7 +11843,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "en_plan",
@@ -11502,7 +11873,8 @@
      "direction"
     ]
    }
-  }
+  },
+  "cover_ms": 7700
  },
  {
   "id": "ar_plan",
@@ -11531,7 +11903,8 @@
      "تطوير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7700
  },
  {
   "id": "en_worth",
@@ -11560,7 +11933,8 @@
      "selfcompassion"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "ar_worth",
@@ -11589,7 +11963,8 @@
      "تقدير الذات"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "en_teach",
@@ -11618,7 +11993,8 @@
      "booklover"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  },
  {
   "id": "ar_teach",
@@ -11647,6 +12023,7 @@
      "كتب"
     ]
    }
-  }
+  },
+  "cover_ms": 7500
  }
 ]

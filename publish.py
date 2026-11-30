@@ -137,9 +137,17 @@ def buffer(query, variables=None):
     return d["data"]
 
 
+def cover_ms(r):
+    """Instagram cover frame: the row's own cover time (set by queue_add from the spec).
+    The old fixed 9000 ms fell past the end of 7-8 s videos, so Instagram showed the last frame."""
+    if r.get("cover_ms"):
+        return int(r["cover_ms"])
+    return int(CFG.get("thumbnail_ms", 5000))
+
+
 def buffer_post(r, plat):
     inp = {"channelId": channel(r)["buffer"][plat], "schedulingType": "automatic", "mode": "shareNow",
-           "assets": [{"video": {"url": video_url(r["id"]), "metadata": {"thumbnailOffset": int(CFG.get("thumbnail_ms", 9000))}}}],
+           "assets": [{"video": {"url": video_url(r["id"]), "metadata": {"thumbnailOffset": cover_ms(r)}}}],
            "text": r["meta"]["instagram"]["caption"],
            "metadata": {"instagram": {"type": "reel", "shouldShareToFeed": True}}}
     out = buffer(BUFFER_MUTATION, {"input": inp})["createPost"]
