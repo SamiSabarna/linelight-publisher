@@ -406,7 +406,8 @@
    }
   },
   "fails": {},
-  "posted_at": "2026-11-28T13:01"
+  "posted_at": "2026-11-28T13:01",
+  "release_deleted": true
  },
  {
   "id": "ar_race",
