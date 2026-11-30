@@ -470,7 +470,8 @@
    }
   },
   "fails": {},
-  "posted_at": "2026-11-28T17:01"
+  "posted_at": "2026-11-28T17:01",
+  "release_deleted": true
  },
  {
   "id": "ar_pawn",
