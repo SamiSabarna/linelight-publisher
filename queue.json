@@ -834,7 +834,8 @@
     ]
    }
   },
-  "cover_ms": 7300
+  "cover_ms": 7300,
+  "variant": "zoom"
  },
  {
   "id": "ar_pushpull",
@@ -864,7 +865,8 @@
     ]
    }
   },
-  "cover_ms": 7300
+  "cover_ms": 7300,
+  "variant": "zoom"
  },
  {
   "id": "en_focus",
@@ -1014,7 +1016,8 @@
     ]
    }
   },
-  "cover_ms": 9500
+  "cover_ms": 9500,
+  "variant": "control"
  },
  {
   "id": "ar_tug",
@@ -1044,7 +1047,8 @@
     ]
    }
   },
-  "cover_ms": 9500
+  "cover_ms": 9500,
+  "variant": "control"
  },
  {
   "id": "en_clap",
@@ -1134,7 +1138,8 @@
     ]
    }
   },
-  "cover_ms": 9500
+  "cover_ms": 9500,
+  "variant": "control"
  },
  {
   "id": "ar_weeds",
@@ -1164,7 +1169,8 @@
     ]
    }
   },
-  "cover_ms": 9500
+  "cover_ms": 9500,
+  "variant": "control"
  },
  {
   "id": "en_polish",
@@ -1254,7 +1260,8 @@
     ]
    }
   },
-  "cover_ms": 9500
+  "cover_ms": 9500,
+  "variant": "zoom"
  },
  {
   "id": "ar_compass",
@@ -1374,7 +1381,8 @@
     ]
    }
   },
-  "cover_ms": 9700
+  "cover_ms": 9700,
+  "variant": "zoom"
  },
  {
   "id": "ar_anchor",
@@ -1404,7 +1412,8 @@
     ]
    }
   },
-  "cover_ms": 9500
+  "cover_ms": 9500,
+  "variant": "zoom"
  },
  {
   "id": "en_crane",
@@ -1434,7 +1443,8 @@
     ]
    }
   },
-  "cover_ms": 5700
+  "cover_ms": 5700,
+  "variant": "control"
  },
  {
   "id": "ar_crane",
@@ -1464,7 +1474,8 @@
     ]
    }
   },
-  "cover_ms": 5700
+  "cover_ms": 5700,
+  "variant": "control"
  },
  {
   "id": "en_battery",
@@ -1494,7 +1505,8 @@
     ]
    }
   },
-  "cover_ms": 9500
+  "cover_ms": 9500,
+  "variant": "zoom"
  },
  {
   "id": "ar_battery",
@@ -1524,7 +1536,8 @@
     ]
    }
   },
-  "cover_ms": 9500
+  "cover_ms": 9500,
+  "variant": "zoom"
  },
  {
   "id": "en_shoes",
@@ -1794,7 +1807,8 @@
     ]
    }
   },
-  "cover_ms": 7700
+  "cover_ms": 7700,
+  "variant": "control"
  },
  {
   "id": "ar_chain",
@@ -1824,7 +1838,8 @@
     ]
    }
   },
-  "cover_ms": 7700
+  "cover_ms": 7700,
+  "variant": "control"
  },
  {
   "id": "en_snowball",
@@ -1854,7 +1869,8 @@
     ]
    }
   },
-  "cover_ms": 9100
+  "cover_ms": 9100,
+  "variant": "zoom"
  },
  {
   "id": "ar_snowball",
@@ -1884,7 +1900,8 @@
     ]
    }
   },
-  "cover_ms": 9100
+  "cover_ms": 9100,
+  "variant": "zoom"
  },
  {
   "id": "en_iceberg",
@@ -1974,7 +1991,8 @@
     ]
    }
   },
-  "cover_ms": 8900
+  "cover_ms": 8900,
+  "variant": "control"
  },
  {
   "id": "ar_kite",
@@ -2004,7 +2022,8 @@
     ]
    }
   },
-  "cover_ms": 8900
+  "cover_ms": 8900,
+  "variant": "control"
  },
  {
   "id": "en_pebble",
@@ -2094,7 +2113,8 @@
     ]
    }
   },
-  "cover_ms": 7400
+  "cover_ms": 7400,
+  "variant": "control"
  },
  {
   "id": "ar_unlocked",
@@ -2124,7 +2144,8 @@
     ]
    }
   },
-  "cover_ms": 7400
+  "cover_ms": 7400,
+  "variant": "control"
  },
  {
   "id": "en_plane",
@@ -2154,7 +2175,8 @@
     ]
    }
   },
-  "cover_ms": 6700
+  "cover_ms": 6700,
+  "variant": "zoom"
  },
  {
   "id": "ar_plane",
@@ -2184,7 +2206,8 @@
     ]
    }
   },
-  "cover_ms": 6700
+  "cover_ms": 6700,
+  "variant": "zoom"
  },
  {
   "id": "en_puzzle",
@@ -9504,7 +9527,8 @@
     ]
    }
   },
-  "cover_ms": 9700
+  "cover_ms": 9700,
+  "variant": "zoom"
  },
  {
   "id": "en_umbrella",
