@@ -534,7 +534,8 @@
    }
   },
   "fails": {},
-  "posted_at": "2026-11-28T23:01"
+  "posted_at": "2026-11-28T23:01",
+  "release_deleted": true
  },
  {
   "id": "ar_screen",
