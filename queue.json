@@ -921,7 +921,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-01T10:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "7XNspmf0LPQ",
   "instagram_id": "",
   "meta": {
    "text": "احمِ تركيزك… كل ما عداه ضجيج.",
@@ -944,7 +944,8 @@
     ]
    }
   },
-  "cover_ms": 9000
+  "cover_ms": 9000,
+  "fails": {}
  },
  {
   "id": "en_snowflake",
