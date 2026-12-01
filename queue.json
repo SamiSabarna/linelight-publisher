@@ -920,7 +920,7 @@
   "id": "ar_focus",
   "lang": "ar",
   "publish_at_utc": "2026-12-01T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "7XNspmf0LPQ",
   "instagram_id": "buffer:6b0e9ae23bd958f56651e908",
   "meta": {
@@ -945,7 +945,8 @@
    }
   },
   "cover_ms": 9000,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-01T10:01"
  },
  {
   "id": "en_snowflake",
