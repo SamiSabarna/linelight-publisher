@@ -630,7 +630,8 @@
    }
   },
   "fails": {},
-  "posted_at": "2026-11-29T14:01"
+  "posted_at": "2026-11-29T14:01",
+  "release_deleted": true
  },
  {
   "id": "en_doors",
