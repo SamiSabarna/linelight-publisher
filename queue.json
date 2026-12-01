@@ -566,7 +566,8 @@
    }
   },
   "fails": {},
-  "posted_at": "2026-11-29T10:01"
+  "posted_at": "2026-11-29T10:01",
+  "release_deleted": true
  },
  {
   "id": "en_copy",
