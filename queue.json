@@ -986,7 +986,7 @@
   "id": "ar_snowflake",
   "lang": "ar",
   "publish_at_utc": "2026-12-01T14:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "ktsZ-fvDJUk",
   "instagram_id": "buffer:6b0ed32bef034cb13bebcdb8",
   "meta": {
@@ -1011,7 +1011,8 @@
    }
   },
   "cover_ms": 7700,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-01T14:01"
  },
  {
   "id": "en_tug",
