@@ -1021,7 +1021,7 @@
   "publish_at_utc": "2026-12-01T17:00",
   "status": "pending",
   "youtube_id": "",
-  "instagram_id": "",
+  "instagram_id": "buffer:6b0efd5c18914b53232b88a9",
   "meta": {
    "text": "Most of your battles are against yourself.",
    "theme": "growth",
@@ -1044,7 +1044,8 @@
    }
   },
   "cover_ms": 9500,
-  "variant": "control"
+  "variant": "control",
+  "fails": {}
  },
  {
   "id": "ar_tug",
