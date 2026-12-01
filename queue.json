@@ -1053,7 +1053,7 @@
   "id": "ar_tug",
   "lang": "ar",
   "publish_at_utc": "2026-12-01T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "Ip9aJ_ZN6sQ",
   "instagram_id": "buffer:6b0f0b6d50976ccd507d2dc5",
   "meta": {
@@ -1079,7 +1079,8 @@
   },
   "cover_ms": 9500,
   "variant": "control",
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-01T18:01"
  },
  {
   "id": "en_clap",
