@@ -1019,7 +1019,7 @@
   "id": "en_tug",
   "lang": "en",
   "publish_at_utc": "2026-12-01T17:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b0efd5c18914b53232b88a9",
   "meta": {
@@ -1045,7 +1045,8 @@
   },
   "cover_ms": 9500,
   "variant": "control",
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-01T17:01"
  },
  {
   "id": "ar_tug",
