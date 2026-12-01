@@ -987,7 +987,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-01T14:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "ktsZ-fvDJUk",
   "instagram_id": "",
   "meta": {
    "text": "لا تتشابه ندفتا ثلج، ولا أنت تشبه أحدًا.",
@@ -1010,7 +1010,8 @@
     ]
    }
   },
-  "cover_ms": 7700
+  "cover_ms": 7700,
+  "fails": {}
  },
  {
   "id": "en_tug",
