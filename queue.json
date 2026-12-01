@@ -1054,7 +1054,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-01T18:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "Ip9aJ_ZN6sQ",
   "instagram_id": "",
   "meta": {
    "text": "أغلب معاركك… مع نفسك.",
@@ -1078,7 +1078,8 @@
    }
   },
   "cover_ms": 9500,
-  "variant": "control"
+  "variant": "control",
+  "fails": {}
  },
  {
   "id": "en_clap",
