@@ -1153,7 +1153,7 @@
   "id": "en_weeds",
   "lang": "en",
   "publish_at_utc": "2026-12-02T13:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b1016984cd6aedb6f2e63a9",
   "meta": {
@@ -1179,7 +1179,8 @@
   },
   "cover_ms": 9500,
   "variant": "control",
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-02T13:01"
  },
  {
   "id": "ar_weeds",
