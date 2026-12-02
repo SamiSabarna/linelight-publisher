@@ -1187,7 +1187,7 @@
   "id": "ar_weeds",
   "lang": "ar",
   "publish_at_utc": "2026-12-02T14:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "RjDrvkpSz4Y",
   "instagram_id": "buffer:6b1024a40601ddd966fcc248",
   "meta": {
@@ -1213,7 +1213,8 @@
   },
   "cover_ms": 9500,
   "variant": "control",
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-02T14:01"
  },
  {
   "id": "en_polish",
