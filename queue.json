@@ -1254,7 +1254,7 @@
   "id": "ar_polish",
   "lang": "ar",
   "publish_at_utc": "2026-12-02T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "GL4NIpKbbGM",
   "instagram_id": "buffer:6b105ce99413c837ecff233c",
   "meta": {
@@ -1279,7 +1279,8 @@
    }
   },
   "cover_ms": 7700,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-02T18:01"
  },
  {
   "id": "en_anchor",
