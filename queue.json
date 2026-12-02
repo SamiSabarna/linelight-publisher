@@ -1287,7 +1287,7 @@
   "id": "en_anchor",
   "lang": "en",
   "publish_at_utc": "2026-12-02T23:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b10a33c37ad1221ca0cbd1e",
   "meta": {
@@ -1313,7 +1313,8 @@
   },
   "cover_ms": 9500,
   "variant": "zoom",
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-02T23:01"
  },
  {
   "id": "ar_compass",
