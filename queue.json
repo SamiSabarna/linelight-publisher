@@ -1120,7 +1120,7 @@
   "id": "ar_clap",
   "lang": "ar",
   "publish_at_utc": "2026-12-02T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "xuPAW0mZpvM",
   "instagram_id": "buffer:6b0fec6871e013098180c9a5",
   "meta": {
@@ -1145,7 +1145,8 @@
    }
   },
   "cover_ms": 7700,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-02T10:01"
  },
  {
   "id": "en_weeds",
