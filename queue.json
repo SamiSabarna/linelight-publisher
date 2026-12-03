@@ -1454,7 +1454,7 @@
   "id": "ar_anchor",
   "lang": "ar",
   "publish_at_utc": "2026-12-03T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "ZqXnWNmj3yk",
   "instagram_id": "buffer:6b11ae67b350f86725632239",
   "meta": {
@@ -1480,7 +1480,8 @@
   },
   "cover_ms": 9500,
   "variant": "zoom",
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-03T18:01"
  },
  {
   "id": "en_crane",
