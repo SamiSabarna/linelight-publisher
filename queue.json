@@ -1455,7 +1455,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-03T18:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "ZqXnWNmj3yk",
   "instagram_id": "",
   "meta": {
    "text": "لن تركض إلى الأمام وأنت تمسك بالماضي.",
@@ -1479,7 +1479,8 @@
    }
   },
   "cover_ms": 9500,
-  "variant": "zoom"
+  "variant": "zoom",
+  "fails": {}
  },
  {
   "id": "en_crane",
