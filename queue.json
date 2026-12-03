@@ -1322,7 +1322,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-03T10:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "036dHvdLsMI",
   "instagram_id": "",
   "meta": {
    "text": "الاتجاه أهم من السرعة.",
@@ -1345,7 +1345,8 @@
     ]
    }
   },
-  "cover_ms": 8100
+  "cover_ms": 8100,
+  "fails": {}
  },
  {
   "id": "en_reroute",
