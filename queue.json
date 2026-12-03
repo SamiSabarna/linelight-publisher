@@ -1321,7 +1321,7 @@
   "id": "ar_compass",
   "lang": "ar",
   "publish_at_utc": "2026-12-03T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "036dHvdLsMI",
   "instagram_id": "buffer:6b113dec866f0719aa482b1c",
   "meta": {
@@ -1346,7 +1346,8 @@
    }
   },
   "cover_ms": 8100,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-03T10:01"
  },
  {
   "id": "en_reroute",
