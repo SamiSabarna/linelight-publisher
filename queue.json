@@ -1388,7 +1388,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-03T14:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "2Wlv7Bu2d0I",
   "instagram_id": "",
   "meta": {
    "text": "أخطأتَ الطريق؟ أعِدِ الحساب، ولا تتوقّف.",
@@ -1411,7 +1411,8 @@
     ]
    }
   },
-  "cover_ms": 7900
+  "cover_ms": 7900,
+  "fails": {}
  },
  {
   "id": "en_bucket",
