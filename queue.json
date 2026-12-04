@@ -1626,7 +1626,7 @@
   "publish_at_utc": "2026-12-04T17:00",
   "status": "pending",
   "youtube_id": "",
-  "instagram_id": "",
+  "instagram_id": "buffer:6b12f1e34fcf717f6d2160d1",
   "meta": {
    "text": "Motivation fades. Habits stay.",
    "theme": "consistency",
@@ -1648,7 +1648,8 @@
     ]
    }
   },
-  "cover_ms": 7500
+  "cover_ms": 7500,
+  "fails": {}
  },
  {
   "id": "ar_shoes",
