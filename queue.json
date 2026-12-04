@@ -1558,7 +1558,7 @@
   "publish_at_utc": "2026-12-04T13:00",
   "status": "pending",
   "youtube_id": "",
-  "instagram_id": "",
+  "instagram_id": "buffer:6b12b99a420df43a5d67c0d9",
   "meta": {
    "text": "Protect your energy. Not everything deserves it.",
    "theme": "balance",
@@ -1581,7 +1581,8 @@
    }
   },
   "cover_ms": 9500,
-  "variant": "zoom"
+  "variant": "zoom",
+  "fails": {}
  },
  {
   "id": "ar_battery",
