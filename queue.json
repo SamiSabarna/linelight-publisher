@@ -1657,7 +1657,7 @@
   "id": "ar_shoes",
   "lang": "ar",
   "publish_at_utc": "2026-12-04T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "thuGAWvSC8A",
   "instagram_id": "buffer:6b12ffea88def3dc6eb760cc",
   "meta": {
@@ -1682,7 +1682,8 @@
    }
   },
   "cover_ms": 7500,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-04T18:01"
  },
  {
   "id": "en_echo",
