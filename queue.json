@@ -1658,7 +1658,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-04T18:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "thuGAWvSC8A",
   "instagram_id": "",
   "meta": {
    "text": "الحماسُ يخبو، والعادةُ تبقى.",
@@ -1681,7 +1681,8 @@
     ]
    }
   },
-  "cover_ms": 7500
+  "cover_ms": 7500,
+  "fails": {}
  },
  {
   "id": "en_echo",
