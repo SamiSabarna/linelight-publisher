@@ -1523,7 +1523,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-04T10:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "bKmkNq1NQAg",
   "instagram_id": "",
   "meta": {
    "text": "طيّةً بعد طيّة، يتعلّم الورقُ الطيران.",
@@ -1547,7 +1547,8 @@
    }
   },
   "cover_ms": 5700,
-  "variant": "control"
+  "variant": "control",
+  "fails": {}
  },
  {
   "id": "en_battery",
