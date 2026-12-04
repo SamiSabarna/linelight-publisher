@@ -1624,7 +1624,7 @@
   "id": "en_shoes",
   "lang": "en",
   "publish_at_utc": "2026-12-04T17:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b12f1e34fcf717f6d2160d1",
   "meta": {
@@ -1649,7 +1649,8 @@
    }
   },
   "cover_ms": 7500,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-04T17:01"
  },
  {
   "id": "ar_shoes",
