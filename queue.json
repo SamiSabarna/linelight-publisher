@@ -1591,7 +1591,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-04T14:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "GhsB_IhcKig",
   "instagram_id": "",
   "meta": {
    "text": "احمِ طاقتك… ليس كل شيء يستحقها.",
@@ -1615,7 +1615,8 @@
    }
   },
   "cover_ms": 9500,
-  "variant": "zoom"
+  "variant": "zoom",
+  "fails": {}
  },
  {
   "id": "en_shoes",
