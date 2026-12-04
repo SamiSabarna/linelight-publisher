@@ -1159,7 +1159,8 @@
   },
   "cover_ms": 7700,
   "fails": {},
-  "posted_at": "2026-12-02T10:01"
+  "posted_at": "2026-12-02T10:01",
+  "release_deleted": true
  },
  {
   "id": "en_weeds",
