@@ -1590,7 +1590,7 @@
   "id": "ar_battery",
   "lang": "ar",
   "publish_at_utc": "2026-12-04T14:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "GhsB_IhcKig",
   "instagram_id": "buffer:6b12c7a252f78f3bb22778a8",
   "meta": {
@@ -1616,7 +1616,8 @@
   },
   "cover_ms": 9500,
   "variant": "zoom",
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-04T14:01"
  },
  {
   "id": "en_shoes",
