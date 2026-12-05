@@ -1855,7 +1855,7 @@
   "id": "ar_against",
   "lang": "ar",
   "publish_at_utc": "2026-12-05T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "-TUn1Lcq0R0",
   "instagram_id": "buffer:6b1451608f3fff7d72744a07",
   "meta": {
@@ -1880,7 +1880,8 @@
    }
   },
   "cover_ms": 9500,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-05T18:01"
  },
  {
   "id": "en_chain",
