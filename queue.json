@@ -1723,7 +1723,7 @@
   "id": "ar_echo",
   "lang": "ar",
   "publish_at_utc": "2026-12-05T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "WeAguulzl6Y",
   "instagram_id": "buffer:6b13e0e2518ba082af1077b2",
   "meta": {
@@ -1748,7 +1748,8 @@
    }
   },
   "cover_ms": 9500,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-05T10:01"
  },
  {
   "id": "en_seesaw",
