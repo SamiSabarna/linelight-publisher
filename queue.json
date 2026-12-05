@@ -1327,7 +1327,8 @@
   "cover_ms": 9500,
   "variant": "zoom",
   "fails": {},
-  "posted_at": "2026-12-02T23:01"
+  "posted_at": "2026-12-02T23:01",
+  "release_deleted": true
  },
  {
   "id": "ar_compass",
