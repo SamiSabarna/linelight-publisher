@@ -1460,7 +1460,8 @@
   "cover_ms": 9700,
   "variant": "zoom",
   "fails": {},
-  "posted_at": "2026-12-03T17:01"
+  "posted_at": "2026-12-03T17:01",
+  "release_deleted": true
  },
  {
   "id": "ar_anchor",
