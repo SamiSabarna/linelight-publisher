@@ -1528,7 +1528,8 @@
   "cover_ms": 5700,
   "variant": "control",
   "fails": {},
-  "posted_at": "2026-12-03T23:01"
+  "posted_at": "2026-12-03T23:01",
+  "release_deleted": true
  },
  {
   "id": "ar_crane",
