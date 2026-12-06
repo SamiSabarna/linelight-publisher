@@ -1922,7 +1922,7 @@
   "id": "ar_chain",
   "lang": "ar",
   "publish_at_utc": "2026-12-06T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "Tj9aU5r8YoU",
   "instagram_id": "buffer:6b15325d8f3fff7d72ddc872",
   "meta": {
@@ -1948,7 +1948,8 @@
   },
   "cover_ms": 7700,
   "variant": "control",
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-06T10:01"
  },
  {
   "id": "en_snowball",
