@@ -1991,7 +1991,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-06T14:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "J_8DMjW9E1I",
   "instagram_id": "",
   "meta": {
    "text": "ابدأ صغيرًا، ولا تتوقّف عن الدفع.",
@@ -2015,7 +2015,8 @@
    }
   },
   "cover_ms": 9100,
-  "variant": "zoom"
+  "variant": "zoom",
+  "fails": {}
  },
  {
   "id": "en_iceberg",
