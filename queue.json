@@ -1956,7 +1956,7 @@
   "id": "en_snowball",
   "lang": "en",
   "publish_at_utc": "2026-12-06T13:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b155c8bb4760ec00e7e7608",
   "meta": {
@@ -1982,7 +1982,8 @@
   },
   "cover_ms": 9100,
   "variant": "zoom",
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-06T13:01"
  },
  {
   "id": "ar_snowball",
