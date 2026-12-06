@@ -2090,7 +2090,7 @@
   "id": "en_kite",
   "lang": "en",
   "publish_at_utc": "2026-12-06T23:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b15e93968318216fab2ebcf",
   "meta": {
@@ -2116,7 +2116,8 @@
   },
   "cover_ms": 8900,
   "variant": "control",
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-06T23:01"
  },
  {
   "id": "ar_kite",
