@@ -2294,7 +2294,7 @@
   "publish_at_utc": "2026-12-07T23:00",
   "status": "pending",
   "youtube_id": "",
-  "instagram_id": "",
+  "instagram_id": "buffer:6b173ab642e81a2a5865b337",
   "meta": {
    "text": "Most attempts fall. One is enough to fly.",
    "theme": "resilience",
@@ -2317,7 +2317,8 @@
    }
   },
   "cover_ms": 6700,
-  "variant": "zoom"
+  "variant": "zoom",
+  "fails": {}
  },
  {
   "id": "ar_plane",
