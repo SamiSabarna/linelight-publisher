@@ -2191,7 +2191,7 @@
   "id": "ar_pebble",
   "lang": "ar",
   "publish_at_utc": "2026-12-07T14:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "xh-7szKRIxs",
   "instagram_id": "buffer:6b16bc2ac8e3e9d235d0e844",
   "meta": {
@@ -2216,7 +2216,8 @@
    }
   },
   "cover_ms": 9500,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-07T14:01"
  },
  {
   "id": "en_unlocked",
