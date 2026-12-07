@@ -2224,7 +2224,7 @@
   "id": "en_unlocked",
   "lang": "en",
   "publish_at_utc": "2026-12-07T17:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b16e661d9995ed1b15a1fce",
   "meta": {
@@ -2250,7 +2250,8 @@
   },
   "cover_ms": 7400,
   "variant": "control",
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-07T17:01"
  },
  {
   "id": "ar_unlocked",
