@@ -2158,7 +2158,7 @@
   "id": "en_pebble",
   "lang": "en",
   "publish_at_utc": "2026-12-07T13:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b16ae1efc1c5fcb1c40590e",
   "meta": {
@@ -2183,7 +2183,8 @@
    }
   },
   "cover_ms": 9500,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-07T13:01"
  },
  {
   "id": "ar_pebble",
