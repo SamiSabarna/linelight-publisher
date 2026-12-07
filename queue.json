@@ -2258,7 +2258,7 @@
   "id": "ar_unlocked",
   "lang": "ar",
   "publish_at_utc": "2026-12-07T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "2alo68o4uwU",
   "instagram_id": "buffer:6b16f46bd2b93f464cf50ed4",
   "meta": {
@@ -2284,7 +2284,8 @@
   },
   "cover_ms": 7400,
   "variant": "control",
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-07T18:01"
  },
  {
   "id": "en_plane",
