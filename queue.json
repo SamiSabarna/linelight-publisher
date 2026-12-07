@@ -2124,7 +2124,7 @@
   "id": "ar_kite",
   "lang": "ar",
   "publish_at_utc": "2026-12-07T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "sZCDnkwS57U",
   "instagram_id": "buffer:6b1683ec433ac411a893a368",
   "meta": {
@@ -2150,7 +2150,8 @@
   },
   "cover_ms": 8900,
   "variant": "control",
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-07T10:01"
  },
  {
   "id": "en_pebble",
