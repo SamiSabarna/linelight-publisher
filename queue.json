@@ -2394,7 +2394,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-08T14:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "AsFLlRAux2M",
   "instagram_id": "",
   "meta": {
    "text": "بعضُ القطع لا تُفهَم إلا حين تكتمل الصورة.",
@@ -2417,7 +2417,8 @@
     ]
    }
   },
-  "cover_ms": 8900
+  "cover_ms": 8900,
+  "fails": {}
  },
  {
   "id": "en_lighthouse",
