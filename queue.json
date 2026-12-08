@@ -2326,7 +2326,7 @@
   "id": "ar_plane",
   "lang": "ar",
   "publish_at_utc": "2026-12-08T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "jxM5WA9pUSU",
   "instagram_id": "buffer:6b17d5673faee62906b7517e",
   "meta": {
@@ -2352,7 +2352,8 @@
   },
   "cover_ms": 6700,
   "variant": "zoom",
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-08T10:01"
  },
  {
   "id": "en_puzzle",
