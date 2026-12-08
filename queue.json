@@ -2427,7 +2427,7 @@
   "id": "en_lighthouse",
   "lang": "en",
   "publish_at_utc": "2026-12-08T17:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b183b4ffee24bcc84e048c4",
   "meta": {
@@ -2455,7 +2455,8 @@
   "fails": {
    "instagram": 1
   },
-  "last_error": "instagram: Buffer 502: {'errors': [{'message': 'An unexpected error occurred', 'path': ['createPost'], 'extensions': {'code': 'UPSTREAM_SERVER_ERROR', 'response': {'status': 502, 'statusText': 'Bad Gateway'}}}], 'data': None}"
+  "last_error": "instagram: Buffer 502: {'errors': [{'message': 'An unexpected error occurred', 'path': ['createPost'], 'extensions': {'code': 'UPSTREAM_SERVER_ERROR', 'response': {'status': 502, 'statusText': 'Bad Gateway'}}}], 'data': None}",
+  "posted_at": "2026-12-08T17:16"
  },
  {
   "id": "ar_lighthouse",
