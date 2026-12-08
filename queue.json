@@ -2463,7 +2463,7 @@
   "id": "ar_lighthouse",
   "lang": "ar",
   "publish_at_utc": "2026-12-08T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "OIgu-U2p4n0",
   "instagram_id": "buffer:6b1845ead5d2bab5ac5aa469",
   "meta": {
@@ -2488,7 +2488,8 @@
    }
   },
   "cover_ms": 8100,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-08T18:01"
  },
  {
   "id": "en_drip",
