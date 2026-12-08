@@ -2327,7 +2327,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-08T10:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "jxM5WA9pUSU",
   "instagram_id": "",
   "meta": {
    "text": "معظمُ المحاولات تسقط، ويكفي أن تطير واحدة.",
@@ -2351,7 +2351,8 @@
    }
   },
   "cover_ms": 6700,
-  "variant": "zoom"
+  "variant": "zoom",
+  "fails": {}
  },
  {
   "id": "en_puzzle",
