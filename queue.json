@@ -2464,7 +2464,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-08T18:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "OIgu-U2p4n0",
   "instagram_id": "",
   "meta": {
    "text": "استمرَّ في الإضاءة، وسيجدك مَن يستحقّك.",
@@ -2487,7 +2487,8 @@
     ]
    }
   },
-  "cover_ms": 8100
+  "cover_ms": 8100,
+  "fails": {}
  },
  {
   "id": "en_drip",
