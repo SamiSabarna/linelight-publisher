@@ -2063,7 +2063,8 @@
   },
   "cover_ms": 8900,
   "fails": {},
-  "posted_at": "2026-12-06T17:01"
+  "posted_at": "2026-12-06T17:01",
+  "release_deleted": true
  },
  {
   "id": "ar_iceberg",
