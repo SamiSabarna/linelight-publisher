@@ -2360,7 +2360,7 @@
   "id": "en_puzzle",
   "lang": "en",
   "publish_at_utc": "2026-12-08T13:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b17ff93d68193f9080ccb25",
   "meta": {
@@ -2385,7 +2385,8 @@
    }
   },
   "cover_ms": 8900,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-08T13:01"
  },
  {
   "id": "ar_puzzle",
