@@ -2450,7 +2450,11 @@
     ]
    }
   },
-  "cover_ms": 8100
+  "cover_ms": 8100,
+  "fails": {
+   "instagram": 1
+  },
+  "last_error": "instagram: Buffer 502: {'errors': [{'message': 'An unexpected error occurred', 'path': ['createPost'], 'extensions': {'code': 'UPSTREAM_SERVER_ERROR', 'response': {'status': 502, 'statusText': 'Bad Gateway'}}}], 'data': None}"
  },
  {
   "id": "ar_lighthouse",
