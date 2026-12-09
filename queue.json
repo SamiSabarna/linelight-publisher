@@ -2529,7 +2529,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-09T10:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "JAWgDUX0zkI",
   "instagram_id": "",
   "meta": {
    "text": "القطرةُ تشقّ الحجر لأنها لا تتوقّف.",
@@ -2552,7 +2552,8 @@
     ]
    }
   },
-  "cover_ms": 9100
+  "cover_ms": 9100,
+  "fails": {}
  },
  {
   "id": "en_shadow",
