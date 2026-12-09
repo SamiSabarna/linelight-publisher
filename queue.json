@@ -2298,7 +2298,8 @@
   "cover_ms": 7400,
   "variant": "control",
   "fails": {},
-  "posted_at": "2026-12-07T18:01"
+  "posted_at": "2026-12-07T18:01",
+  "release_deleted": true
  },
  {
   "id": "en_plane",
