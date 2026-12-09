@@ -2660,7 +2660,7 @@
   "id": "ar_storm",
   "lang": "ar",
   "publish_at_utc": "2026-12-09T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "Z5eGLmdexhk",
   "instagram_id": "buffer:6b199770c66f35512b1546c6",
   "meta": {
@@ -2685,7 +2685,8 @@
    }
   },
   "cover_ms": 9100,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-09T18:01"
  },
  {
   "id": "en_mask",
