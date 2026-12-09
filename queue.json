@@ -2528,7 +2528,7 @@
   "id": "ar_drip",
   "lang": "ar",
   "publish_at_utc": "2026-12-09T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "JAWgDUX0zkI",
   "instagram_id": "buffer:6b1926e5d1bbd1ce430f2995",
   "meta": {
@@ -2553,7 +2553,8 @@
    }
   },
   "cover_ms": 9100,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-09T10:01"
  },
  {
   "id": "en_shadow",
