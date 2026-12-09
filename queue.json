@@ -2594,7 +2594,7 @@
   "id": "ar_shadow",
   "lang": "ar",
   "publish_at_utc": "2026-12-09T14:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "W2siGRbLHsc",
   "instagram_id": "buffer:6b195f2da78ff248458849d8",
   "meta": {
@@ -2619,7 +2619,8 @@
    }
   },
   "cover_ms": 9100,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-09T14:01"
  },
  {
   "id": "en_storm",
