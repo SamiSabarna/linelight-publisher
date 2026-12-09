@@ -2661,7 +2661,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-09T18:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "Z5eGLmdexhk",
   "instagram_id": "",
   "meta": {
    "text": "العواصفُ لا تدوم، فابقَ واقفًا.",
@@ -2684,7 +2684,8 @@
     ]
    }
   },
-  "cover_ms": 9100
+  "cover_ms": 9100,
+  "fails": {}
  },
  {
   "id": "en_mask",
