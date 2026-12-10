@@ -2825,7 +2825,7 @@
   "id": "en_bench",
   "lang": "en",
   "publish_at_utc": "2026-12-10T17:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b1adae04e3b1c51d76be4ae",
   "meta": {
@@ -2850,7 +2850,8 @@
    }
   },
   "cover_ms": 5200,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-10T17:01"
  },
  {
   "id": "ar_bench",
