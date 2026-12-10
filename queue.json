@@ -2468,7 +2468,8 @@
    "instagram": 1
   },
   "last_error": "instagram: Buffer 502: {'errors': [{'message': 'An unexpected error occurred', 'path': ['createPost'], 'extensions': {'code': 'UPSTREAM_SERVER_ERROR', 'response': {'status': 502, 'statusText': 'Bad Gateway'}}}], 'data': None}",
-  "posted_at": "2026-12-08T17:16"
+  "posted_at": "2026-12-08T17:16",
+  "release_deleted": true
  },
  {
   "id": "ar_lighthouse",
