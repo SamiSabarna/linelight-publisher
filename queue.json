@@ -2727,7 +2727,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-10T10:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "tx3vWWYU05E",
   "instagram_id": "",
   "meta": {
    "text": "انزعِ القناع، فحقيقتُك تكفي.",
@@ -2750,7 +2750,8 @@
     ]
    }
   },
-  "cover_ms": 8900
+  "cover_ms": 8900,
+  "fails": {}
  },
  {
   "id": "en_key",
