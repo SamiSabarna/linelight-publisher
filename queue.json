@@ -2726,7 +2726,7 @@
   "id": "ar_mask",
   "lang": "ar",
   "publish_at_utc": "2026-12-10T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "tx3vWWYU05E",
   "instagram_id": "buffer:6b1a786bededef7c06f1f3cd",
   "meta": {
@@ -2751,7 +2751,8 @@
    }
   },
   "cover_ms": 8900,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-10T10:01"
  },
  {
   "id": "en_key",
