@@ -2858,7 +2858,7 @@
   "id": "ar_bench",
   "lang": "ar",
   "publish_at_utc": "2026-12-10T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "L9fGZBxRf4g",
   "instagram_id": "buffer:6b1ae8ec357d552c98db77a7",
   "meta": {
@@ -2883,7 +2883,8 @@
    }
   },
   "cover_ms": 5200,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-10T18:01"
  },
  {
   "id": "en_rope",
