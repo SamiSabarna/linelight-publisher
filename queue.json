@@ -2859,7 +2859,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-10T18:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "L9fGZBxRf4g",
   "instagram_id": "",
   "meta": {
    "text": "استرِحْ إن تعبت، لكن لا تستسلم.",
@@ -2882,7 +2882,8 @@
     ]
    }
   },
-  "cover_ms": 5200
+  "cover_ms": 5200,
+  "fails": {}
  },
  {
   "id": "en_rope",
