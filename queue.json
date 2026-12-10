@@ -2332,7 +2332,8 @@
   "cover_ms": 6700,
   "variant": "zoom",
   "fails": {},
-  "posted_at": "2026-12-07T23:01"
+  "posted_at": "2026-12-07T23:01",
+  "release_deleted": true
  },
  {
   "id": "ar_plane",
