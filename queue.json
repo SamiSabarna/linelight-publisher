@@ -2567,7 +2567,8 @@
   },
   "cover_ms": 9100,
   "fails": {},
-  "posted_at": "2026-12-09T10:01"
+  "posted_at": "2026-12-09T10:01",
+  "release_deleted": true
  },
  {
   "id": "en_shadow",
