@@ -3089,7 +3089,7 @@
   "id": "en_pull",
   "lang": "en",
   "publish_at_utc": "2026-12-11T23:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b1c80b96dc694db6416b101",
   "meta": {
@@ -3114,7 +3114,8 @@
    }
   },
   "cover_ms": 8900,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-11T23:01"
  },
  {
   "id": "ar_pull",
