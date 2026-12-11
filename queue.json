@@ -2925,7 +2925,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-11T10:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "WZT9TK_AFUA",
   "instagram_id": "",
   "meta": {
    "text": "انظرْ إلى حيث تمضي، لا إلى حيث قد تسقط.",
@@ -2948,7 +2948,8 @@
     ]
    }
   },
-  "cover_ms": 9300
+  "cover_ms": 9300,
+  "fails": {}
  },
  {
   "id": "en_sculpt",
