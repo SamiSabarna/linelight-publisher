@@ -3023,7 +3023,7 @@
   "id": "en_pace",
   "lang": "en",
   "publish_at_utc": "2026-12-11T17:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b1c2c59f0acc85badd1edfa",
   "meta": {
@@ -3048,7 +3048,8 @@
    }
   },
   "cover_ms": 9500,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-11T17:01"
  },
  {
   "id": "ar_pace",
