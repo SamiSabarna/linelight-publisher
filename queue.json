@@ -3057,7 +3057,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-11T18:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "UuCdmqBhs9U",
   "instagram_id": "",
   "meta": {
    "text": "البطءُ لا يضرّ، التوقّفُ هو ما يضرّ.",
@@ -3080,7 +3080,8 @@
     ]
    }
   },
-  "cover_ms": 9500
+  "cover_ms": 9500,
+  "fails": {}
  },
  {
   "id": "en_pull",
