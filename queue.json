@@ -3056,7 +3056,7 @@
   "id": "ar_pace",
   "lang": "ar",
   "publish_at_utc": "2026-12-11T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "UuCdmqBhs9U",
   "instagram_id": "buffer:6b1c3a69a005c256b6057858",
   "meta": {
@@ -3081,7 +3081,8 @@
    }
   },
   "cover_ms": 9500,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-11T18:01"
  },
  {
   "id": "en_pull",
