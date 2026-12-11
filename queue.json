@@ -2924,7 +2924,7 @@
   "id": "ar_rope",
   "lang": "ar",
   "publish_at_utc": "2026-12-11T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "WZT9TK_AFUA",
   "instagram_id": "buffer:6b1bc9e253133fb5cc3d5d2d",
   "meta": {
@@ -2949,7 +2949,8 @@
    }
   },
   "cover_ms": 9300,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-11T10:01"
  },
  {
   "id": "en_sculpt",
