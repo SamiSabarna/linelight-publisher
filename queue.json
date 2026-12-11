@@ -2990,7 +2990,7 @@
   "id": "ar_sculpt",
   "lang": "ar",
   "publish_at_utc": "2026-12-11T14:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "GgLvA8Ilcvw",
   "instagram_id": "buffer:6b1c023deadb57b0699cc004",
   "meta": {
@@ -3015,7 +3015,8 @@
    }
   },
   "cover_ms": 8900,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-11T14:01"
  },
  {
   "id": "en_pace",
