@@ -2991,7 +2991,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-11T14:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "GgLvA8Ilcvw",
   "instagram_id": "",
   "meta": {
    "text": "يُشكّلك ما تُكرّره كلَّ يوم.",
@@ -3014,7 +3014,8 @@
     ]
    }
   },
-  "cover_ms": 8900
+  "cover_ms": 8900,
+  "fails": {}
  },
  {
   "id": "en_pace",
