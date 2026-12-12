@@ -3122,7 +3122,7 @@
   "id": "ar_pull",
   "lang": "ar",
   "publish_at_utc": "2026-12-12T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "dBlkyGQoOSA",
   "instagram_id": "buffer:6b1d1b5eeb81417f37ffe01c",
   "meta": {
@@ -3147,7 +3147,8 @@
    }
   },
   "cover_ms": 8900,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-12T10:01"
  },
  {
   "id": "en_fog",
