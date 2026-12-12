@@ -3188,7 +3188,7 @@
   "id": "ar_fog",
   "lang": "ar",
   "publish_at_utc": "2026-12-12T14:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "n6YsV35tsCc",
   "instagram_id": "buffer:6b1d539fe4127730e1658365",
   "meta": {
@@ -3213,7 +3213,8 @@
    }
   },
   "cover_ms": 8900,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-12T14:01"
  },
  {
   "id": "en_crack",
