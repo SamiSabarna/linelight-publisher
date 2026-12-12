@@ -3254,7 +3254,7 @@
   "id": "ar_crack",
   "lang": "ar",
   "publish_at_utc": "2026-12-12T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "F77eVaSn4d0",
   "instagram_id": "buffer:6b1d8be0bc9ba00e327dcefe",
   "meta": {
@@ -3279,7 +3279,8 @@
    }
   },
   "cover_ms": 8700,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-12T18:01"
  },
  {
   "id": "en_spark",
