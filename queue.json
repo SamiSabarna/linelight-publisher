@@ -3255,7 +3255,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-12T18:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "F77eVaSn4d0",
   "instagram_id": "",
   "meta": {
    "text": "الأرضُ الصلبة لا توقفُ بذرةً مُصِرّة.",
@@ -3278,7 +3278,8 @@
     ]
    }
   },
-  "cover_ms": 8700
+  "cover_ms": 8700,
+  "fails": {}
  },
  {
   "id": "en_spark",
