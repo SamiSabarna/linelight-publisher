@@ -3155,7 +3155,7 @@
   "id": "en_fog",
   "lang": "en",
   "publish_at_utc": "2026-12-12T13:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b1d458e6424bceeb2195687",
   "meta": {
@@ -3180,7 +3180,8 @@
    }
   },
   "cover_ms": 8900,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-12T13:01"
  },
  {
   "id": "ar_fog",
