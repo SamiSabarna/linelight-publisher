@@ -3485,7 +3485,7 @@
   "id": "en_stone",
   "lang": "en",
   "publish_at_utc": "2026-12-13T23:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b1f23b0cc218f1d97d27523",
   "meta": {
@@ -3510,7 +3510,8 @@
    }
   },
   "cover_ms": 8200,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-13T23:01"
  },
  {
   "id": "ar_stone",
