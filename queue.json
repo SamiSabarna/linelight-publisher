@@ -3452,7 +3452,7 @@
   "id": "ar_pot",
   "lang": "ar",
   "publish_at_utc": "2026-12-13T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "U4RWHUK4Aag",
   "instagram_id": "buffer:6b1edd61cc218f1d97bde8d2",
   "meta": {
@@ -3477,7 +3477,8 @@
    }
   },
   "cover_ms": 7300,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-13T18:01"
  },
  {
   "id": "en_stone",
