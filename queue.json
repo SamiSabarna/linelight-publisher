@@ -3320,7 +3320,7 @@
   "id": "ar_spark",
   "lang": "ar",
   "publish_at_utc": "2026-12-13T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "bLIFLS6Dyt8",
   "instagram_id": "buffer:6b1e6ce0bee0e9daaed1da7b",
   "meta": {
@@ -3345,7 +3345,8 @@
    }
   },
   "cover_ms": 7200,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-13T10:01"
  },
  {
   "id": "en_gap",
