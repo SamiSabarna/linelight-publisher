@@ -3321,7 +3321,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-13T10:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "bLIFLS6Dyt8",
   "instagram_id": "",
   "meta": {
    "text": "شرارةٌ واحدة تكفي.",
@@ -3344,7 +3344,8 @@
     ]
    }
   },
-  "cover_ms": 7200
+  "cover_ms": 7200,
+  "fails": {}
  },
  {
   "id": "en_gap",
