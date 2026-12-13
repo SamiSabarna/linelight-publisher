@@ -3062,7 +3062,8 @@
   },
   "cover_ms": 9500,
   "fails": {},
-  "posted_at": "2026-12-11T17:01"
+  "posted_at": "2026-12-11T17:01",
+  "release_deleted": true
  },
  {
   "id": "ar_pace",
