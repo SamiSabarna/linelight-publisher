@@ -3029,7 +3029,8 @@
   },
   "cover_ms": 8900,
   "fails": {},
-  "posted_at": "2026-12-11T14:01"
+  "posted_at": "2026-12-11T14:01",
+  "release_deleted": true
  },
  {
   "id": "en_pace",
