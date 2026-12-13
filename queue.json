@@ -2963,7 +2963,8 @@
   },
   "cover_ms": 9300,
   "fails": {},
-  "posted_at": "2026-12-11T10:01"
+  "posted_at": "2026-12-11T10:01",
+  "release_deleted": true
  },
  {
   "id": "en_sculpt",
