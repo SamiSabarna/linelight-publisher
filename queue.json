@@ -3387,7 +3387,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-13T14:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "QHsLhWO-n5o",
   "instagram_id": "",
   "meta": {
    "text": "الفجوةُ تبدو أكبر من الحافّة.",
@@ -3410,7 +3410,8 @@
     ]
    }
   },
-  "cover_ms": 8300
+  "cover_ms": 8300,
+  "fails": {}
  },
  {
   "id": "en_pot",
