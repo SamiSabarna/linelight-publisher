@@ -3353,7 +3353,7 @@
   "id": "en_gap",
   "lang": "en",
   "publish_at_utc": "2026-12-13T13:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b1e9707cc218f1d97a66528",
   "meta": {
@@ -3378,7 +3378,8 @@
    }
   },
   "cover_ms": 8300,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-13T13:01"
  },
  {
   "id": "ar_gap",
