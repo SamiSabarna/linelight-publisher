@@ -2930,7 +2930,8 @@
   },
   "cover_ms": 9300,
   "fails": {},
-  "posted_at": "2026-12-10T23:01"
+  "posted_at": "2026-12-10T23:01",
+  "release_deleted": true
  },
  {
   "id": "ar_rope",
