@@ -3518,7 +3518,7 @@
   "id": "ar_stone",
   "lang": "ar",
   "publish_at_utc": "2026-12-14T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "PL0DR5Cm3tM",
   "instagram_id": "buffer:6b1fbe637d6611c6f4f965a6",
   "meta": {
@@ -3543,7 +3543,8 @@
    }
   },
   "cover_ms": 8200,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-14T10:01"
  },
  {
   "id": "en_lantern",
