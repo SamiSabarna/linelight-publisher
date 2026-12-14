@@ -3617,7 +3617,7 @@
   "id": "en_nail",
   "lang": "en",
   "publish_at_utc": "2026-12-14T17:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b2020d13a214aa96fd41b62",
   "meta": {
@@ -3642,7 +3642,8 @@
    }
   },
   "cover_ms": 8500,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-14T17:01"
  },
  {
   "id": "ar_nail",
