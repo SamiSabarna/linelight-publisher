@@ -3585,7 +3585,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-14T14:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "jIyPHRjJQs4",
   "instagram_id": "",
   "meta": {
    "text": "لا تنتظرِ النور، احمِلْهُ معك.",
@@ -3608,7 +3608,8 @@
     ]
    }
   },
-  "cover_ms": 8000
+  "cover_ms": 8000,
+  "fails": {}
  },
  {
   "id": "en_nail",
