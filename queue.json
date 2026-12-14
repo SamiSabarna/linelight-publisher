@@ -3519,7 +3519,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-14T10:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "PL0DR5Cm3tM",
   "instagram_id": "",
   "meta": {
    "text": "إن تعثّرتَ به مرّتين، فأزِحْهُ من طريقك.",
@@ -3542,7 +3542,8 @@
     ]
    }
   },
-  "cover_ms": 8200
+  "cover_ms": 8200,
+  "fails": {}
  },
  {
   "id": "en_lantern",
