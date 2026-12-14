@@ -3651,7 +3651,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-14T18:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "wN7ODpe-Z8U",
   "instagram_id": "",
   "meta": {
    "text": "اطرُقِ المسمارَ نفسه حتى يثبت.",
@@ -3674,7 +3674,8 @@
     ]
    }
   },
-  "cover_ms": 8500
+  "cover_ms": 8500,
+  "fails": {}
  },
  {
   "id": "en_ice",
