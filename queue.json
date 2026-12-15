@@ -3782,7 +3782,7 @@
   "id": "ar_knot",
   "lang": "ar",
   "publish_at_utc": "2026-12-15T14:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "yFgaJwCaE0w",
   "instagram_id": "buffer:6b214828183f2a68c448be32",
   "meta": {
@@ -3807,7 +3807,8 @@
    }
   },
   "cover_ms": 7900,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-15T14:01"
  },
  {
   "id": "en_books",
