@@ -3717,7 +3717,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-15T10:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "oLaTnh_DvF4",
   "instagram_id": "",
   "meta": {
    "text": "بعضُ الأشياء لا تحتاج قوّة، بل دفئًا.",
@@ -3740,7 +3740,8 @@
     ]
    }
   },
-  "cover_ms": 8900
+  "cover_ms": 8900,
+  "fails": {}
  },
  {
   "id": "en_knot",
