@@ -3848,7 +3848,7 @@
   "id": "ar_books",
   "lang": "ar",
   "publish_at_utc": "2026-12-15T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "E9c-uDSOvW4",
   "instagram_id": "buffer:6b2180673630d3a886e1ef61",
   "meta": {
@@ -3873,7 +3873,8 @@
    }
   },
   "cover_ms": 7200,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-15T18:01"
  },
  {
   "id": "en_cairn",
