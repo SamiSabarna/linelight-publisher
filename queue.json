@@ -3783,7 +3783,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-15T14:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "yFgaJwCaE0w",
   "instagram_id": "",
   "meta": {
    "text": "فُكَّ العُقَد واحدةً تلوَ الأخرى.",
@@ -3806,7 +3806,8 @@
     ]
    }
   },
-  "cover_ms": 7900
+  "cover_ms": 7900,
+  "fails": {}
  },
  {
   "id": "en_books",
