@@ -3881,7 +3881,7 @@
   "id": "en_cairn",
   "lang": "en",
   "publish_at_utc": "2026-12-15T23:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b21c6ba807eb274112e03c7",
   "meta": {
@@ -3906,7 +3906,8 @@
    }
   },
   "cover_ms": 6900,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-15T23:01"
  },
  {
   "id": "ar_cairn",
