@@ -3849,7 +3849,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-15T18:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "E9c-uDSOvW4",
   "instagram_id": "",
   "meta": {
    "text": "كلُّ كتابٍ درجةٌ إلى الأعلى.",
@@ -3872,7 +3872,8 @@
     ]
    }
   },
-  "cover_ms": 7200
+  "cover_ms": 7200,
+  "fails": {}
  },
  {
   "id": "en_cairn",
