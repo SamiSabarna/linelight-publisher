@@ -3491,7 +3491,8 @@
   },
   "cover_ms": 7300,
   "fails": {},
-  "posted_at": "2026-12-13T18:01"
+  "posted_at": "2026-12-13T18:01",
+  "release_deleted": true
  },
  {
   "id": "en_stone",
