@@ -3716,7 +3716,7 @@
   "id": "ar_ice",
   "lang": "ar",
   "publish_at_utc": "2026-12-15T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "oLaTnh_DvF4",
   "instagram_id": "buffer:6b210fe7634e104e2dc0d290",
   "meta": {
@@ -3741,7 +3741,8 @@
    }
   },
   "cover_ms": 8900,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-15T10:01"
  },
  {
   "id": "en_knot",
