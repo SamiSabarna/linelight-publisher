@@ -3623,7 +3623,8 @@
   },
   "cover_ms": 8000,
   "fails": {},
-  "posted_at": "2026-12-14T14:01"
+  "posted_at": "2026-12-14T14:01",
+  "release_deleted": true
  },
  {
   "id": "en_nail",
