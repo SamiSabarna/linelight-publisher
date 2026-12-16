@@ -3915,7 +3915,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-16T10:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "pUzL7yizGrw",
   "instagram_id": "",
   "meta": {
    "text": "السكينةُ تُبنى حجرًا فوق حجر.",
@@ -3938,7 +3938,8 @@
     ]
    }
   },
-  "cover_ms": 6900
+  "cover_ms": 6900,
+  "fails": {}
  },
  {
   "id": "en_busstop",
