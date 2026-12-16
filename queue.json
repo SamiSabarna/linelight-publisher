@@ -4048,7 +4048,7 @@
   "id": "ar_needle",
   "lang": "ar",
   "publish_at_utc": "2026-12-16T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "Th1br_bSSRo",
   "instagram_id": "buffer:6b22d564c10ee80c22dbf85d",
   "meta": {
@@ -4076,7 +4076,8 @@
   "fails": {
    "instagram": 1
   },
-  "last_error": "instagram: Invalid post: Video could not be read from its URL."
+  "last_error": "instagram: Invalid post: Video could not be read from its URL.",
+  "posted_at": "2026-12-16T18:16"
  },
  {
   "id": "en_page",
