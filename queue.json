@@ -4071,7 +4071,10 @@
    }
   },
   "cover_ms": 8100,
-  "fails": {}
+  "fails": {
+   "instagram": 1
+  },
+  "last_error": "instagram: Invalid post: Video could not be read from its URL."
  },
  {
   "id": "en_page",
