@@ -4083,7 +4083,7 @@
   "id": "en_page",
   "lang": "en",
   "publish_at_utc": "2026-12-16T23:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b23183b9d055cc19da8b084",
   "meta": {
@@ -4108,7 +4108,8 @@
    }
   },
   "cover_ms": 8500,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-16T23:01"
  },
  {
   "id": "ar_page",
