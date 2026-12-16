@@ -3914,7 +3914,7 @@
   "id": "ar_cairn",
   "lang": "ar",
   "publish_at_utc": "2026-12-16T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "pUzL7yizGrw",
   "instagram_id": "buffer:6b2261690a8d40d498cdf431",
   "meta": {
@@ -3939,7 +3939,8 @@
    }
   },
   "cover_ms": 6900,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-16T10:01"
  },
  {
   "id": "en_busstop",
