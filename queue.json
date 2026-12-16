@@ -4013,7 +4013,7 @@
   "id": "en_needle",
   "lang": "en",
   "publish_at_utc": "2026-12-16T17:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b22c3e13fd99e01e59b56e2",
   "meta": {
@@ -4038,7 +4038,8 @@
    }
   },
   "cover_ms": 8100,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-16T17:01"
  },
  {
   "id": "ar_needle",
