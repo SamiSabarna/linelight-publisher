@@ -3788,7 +3788,8 @@
   },
   "cover_ms": 7900,
   "fails": {},
-  "posted_at": "2026-12-15T13:01"
+  "posted_at": "2026-12-15T13:01",
+  "release_deleted": true
  },
  {
   "id": "ar_knot",
