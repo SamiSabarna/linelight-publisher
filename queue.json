@@ -4182,7 +4182,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-17T14:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "bTwLi2gL9b0",
   "instagram_id": "",
   "meta": {
    "text": "الضوءُ المشتّتُ يُدفئ، والمركَّزُ يُشعل.",
@@ -4205,7 +4205,8 @@
     ]
    }
   },
-  "cover_ms": 8300
+  "cover_ms": 8300,
+  "fails": {}
  },
  {
   "id": "en_glass",
