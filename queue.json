@@ -4116,7 +4116,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-17T10:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "MAIIqXGzC9U",
   "instagram_id": "",
   "meta": {
    "text": "كلُّ صباحٍ صفحةٌ بيضاء.",
@@ -4139,7 +4139,8 @@
     ]
    }
   },
-  "cover_ms": 8500
+  "cover_ms": 8500,
+  "fails": {}
  },
  {
   "id": "en_lens",
