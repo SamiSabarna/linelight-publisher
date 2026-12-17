@@ -4181,7 +4181,7 @@
   "id": "ar_lens",
   "lang": "ar",
   "publish_at_utc": "2026-12-17T14:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "bTwLi2gL9b0",
   "instagram_id": "buffer:6b23eb3b945e9790e16ac7f3",
   "meta": {
@@ -4206,7 +4206,8 @@
    }
   },
   "cover_ms": 8300,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-17T14:01"
  },
  {
   "id": "en_glass",
