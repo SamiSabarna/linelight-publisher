@@ -3887,7 +3887,8 @@
   },
   "cover_ms": 7200,
   "fails": {},
-  "posted_at": "2026-12-15T18:01"
+  "posted_at": "2026-12-15T18:01",
+  "release_deleted": true
  },
  {
   "id": "en_cairn",
