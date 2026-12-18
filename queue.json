@@ -4478,7 +4478,7 @@
   "id": "en_stillwater",
   "lang": "en",
   "publish_at_utc": "2026-12-18T23:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b25bb4ddf824b962d162f47",
   "meta": {
@@ -4503,7 +4503,8 @@
    }
   },
   "cover_ms": 8500,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-18T23:01"
  },
  {
   "id": "ar_stillwater",
