@@ -4314,7 +4314,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-18T10:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "yash25ATdpM",
   "instagram_id": "",
   "meta": {
    "text": "التقدّمُ لا يسير في خطٍّ مستقيم.",
@@ -4337,7 +4337,8 @@
     ]
    }
   },
-  "cover_ms": 8900
+  "cover_ms": 8900,
+  "fails": {}
  },
  {
   "id": "en_kintsugi",
