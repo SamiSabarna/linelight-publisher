@@ -4445,7 +4445,7 @@
   "id": "ar_jar",
   "lang": "ar",
   "publish_at_utc": "2026-12-18T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "jOMzniq4eKM",
   "instagram_id": "buffer:6b2574e9e7c97fdf6b26722a",
   "meta": {
@@ -4470,7 +4470,8 @@
    }
   },
   "cover_ms": 8500,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-18T18:01"
  },
  {
   "id": "en_stillwater",
