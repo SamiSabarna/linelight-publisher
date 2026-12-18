@@ -4379,7 +4379,7 @@
   "id": "ar_kintsugi",
   "lang": "ar",
   "publish_at_utc": "2026-12-18T14:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "LTsG-axMChM",
   "instagram_id": "buffer:6b253cba87dd5f5685f652c4",
   "meta": {
@@ -4404,7 +4404,8 @@
    }
   },
   "cover_ms": 8100,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-18T14:01"
  },
  {
   "id": "en_jar",
