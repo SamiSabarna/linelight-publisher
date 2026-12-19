@@ -4647,7 +4647,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-19T18:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "hi80HdIF_MM",
   "instagram_id": "",
   "meta": {
    "text": "معظمُ المخاوف تصغر حين تُشعل الضوء.",
@@ -4670,7 +4670,8 @@
     ]
    }
   },
-  "cover_ms": 8300
+  "cover_ms": 8300,
+  "fails": {}
  },
  {
   "id": "en_beside",
