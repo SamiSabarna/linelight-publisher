@@ -4187,7 +4187,8 @@
   },
   "cover_ms": 8300,
   "fails": {},
-  "posted_at": "2026-12-17T13:01"
+  "posted_at": "2026-12-17T13:01",
+  "release_deleted": true
  },
  {
   "id": "ar_lens",
