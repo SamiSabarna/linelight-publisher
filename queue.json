@@ -4613,7 +4613,7 @@
   "id": "en_monster",
   "lang": "en",
   "publish_at_utc": "2026-12-19T17:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b26b863ba690c34a1e767f6",
   "meta": {
@@ -4638,7 +4638,8 @@
    }
   },
   "cover_ms": 8300,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-19T17:01"
  },
  {
   "id": "ar_monster",
