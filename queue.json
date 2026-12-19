@@ -4511,7 +4511,7 @@
   "id": "ar_stillwater",
   "lang": "ar",
   "publish_at_utc": "2026-12-19T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "7n6pc_BR0PQ",
   "instagram_id": "buffer:6b2655e7d0c4ec9f2a50cedc",
   "meta": {
@@ -4536,7 +4536,8 @@
    }
   },
   "cover_ms": 8500,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-19T10:01"
  },
  {
   "id": "en_bloom",
