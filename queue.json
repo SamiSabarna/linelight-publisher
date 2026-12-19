@@ -4581,7 +4581,7 @@
   "id": "ar_bloom",
   "lang": "ar",
   "publish_at_utc": "2026-12-19T14:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "m4nC3R5XUGU",
   "instagram_id": "buffer:6b268e404100e28c1161c838",
   "meta": {
@@ -4606,7 +4606,8 @@
    }
   },
   "cover_ms": 6500,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-19T14:01"
  },
  {
   "id": "en_monster",
