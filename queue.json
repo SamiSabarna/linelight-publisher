@@ -4646,7 +4646,7 @@
   "id": "ar_monster",
   "lang": "ar",
   "publish_at_utc": "2026-12-19T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "hi80HdIF_MM",
   "instagram_id": "buffer:6b26c67c8853afb10bd9b406",
   "meta": {
@@ -4671,7 +4671,8 @@
    }
   },
   "cover_ms": 8300,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-19T18:01"
  },
  {
   "id": "en_beside",
