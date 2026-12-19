@@ -4568,7 +4568,11 @@
     ]
    }
   },
-  "cover_ms": 6500
+  "cover_ms": 6500,
+  "fails": {
+   "instagram": 1
+  },
+  "last_error": "instagram: Buffer 200: {'errors': [{'message': 'The operation was aborted due to timeout', 'path': ['createPost'], 'extensions': {'request': {'method': 'POST', 'body': '{\"query\":\"mutation CreatePost($_createPost_input:CreatePostInput!){createPost(input:$_createPost_input){__typename ...on PostActionSuccess{pos"
  },
  {
   "id": "ar_bloom",
