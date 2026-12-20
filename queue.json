@@ -4778,7 +4778,7 @@
   "id": "ar_gears",
   "lang": "ar",
   "publish_at_utc": "2026-12-20T14:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "uhyrZnYpia8",
   "instagram_id": "buffer:6b27e0cdba690c34a14e28c2",
   "meta": {
@@ -4803,7 +4803,8 @@
    }
   },
   "cover_ms": 8500,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-20T14:06"
  },
  {
   "id": "en_mirror",
