@@ -4779,7 +4779,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-20T14:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "uhyrZnYpia8",
   "instagram_id": "",
   "meta": {
    "text": "الأفعالُ الصغيرة تُدير العجلاتِ الكبيرة.",
@@ -4802,7 +4802,8 @@
     ]
    }
   },
-  "cover_ms": 8500
+  "cover_ms": 8500,
+  "fails": {}
  },
  {
   "id": "en_mirror",
