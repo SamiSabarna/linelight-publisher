@@ -4712,7 +4712,7 @@
   "id": "ar_beside",
   "lang": "ar",
   "publish_at_utc": "2026-12-20T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "vovhbZNorUk",
   "instagram_id": "buffer:6b27a76ecdca2b4c2a765940",
   "meta": {
@@ -4737,7 +4737,8 @@
    }
   },
   "cover_ms": 8500,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-20T10:01"
  },
  {
   "id": "en_gears",
