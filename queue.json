@@ -4713,7 +4713,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-20T10:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "vovhbZNorUk",
   "instagram_id": "",
   "meta": {
    "text": "لا تحتاج الكلماتِ المناسبة، يكفي أن تكون معه.",
@@ -4736,7 +4736,8 @@
     ]
    }
   },
-  "cover_ms": 8500
+  "cover_ms": 8500,
+  "fails": {}
  },
  {
   "id": "en_gears",
