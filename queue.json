@@ -4877,7 +4877,7 @@
   "id": "en_castle",
   "lang": "en",
   "publish_at_utc": "2026-12-20T23:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b285e4d69ca630ae2587ba2",
   "meta": {
@@ -4902,7 +4902,8 @@
    }
   },
   "cover_ms": 8900,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-20T23:01"
  },
  {
   "id": "ar_castle",
