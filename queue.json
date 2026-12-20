@@ -4451,7 +4451,8 @@
   },
   "cover_ms": 8500,
   "fails": {},
-  "posted_at": "2026-12-18T17:01"
+  "posted_at": "2026-12-18T17:01",
+  "release_deleted": true
  },
  {
   "id": "ar_jar",
