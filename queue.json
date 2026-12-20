@@ -4844,7 +4844,7 @@
   "id": "ar_mirror",
   "lang": "ar",
   "publish_at_utc": "2026-12-20T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "6m50dYZLK7w",
   "instagram_id": "buffer:6b2817fbcdca2b4c2aa0ebf9",
   "meta": {
@@ -4869,7 +4869,8 @@
    }
   },
   "cover_ms": 8500,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-20T18:01"
  },
  {
   "id": "en_castle",
