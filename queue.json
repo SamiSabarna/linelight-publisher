@@ -4977,7 +4977,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-21T14:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "6uYw7zZCpuU",
   "instagram_id": "",
   "meta": {
    "text": "انمُ نحو ما يُضيئك.",
@@ -5000,7 +5000,8 @@
     ]
    }
   },
-  "cover_ms": 8700
+  "cover_ms": 8700,
+  "fails": {}
  },
  {
   "id": "en_ripple",
