@@ -4976,7 +4976,7 @@
   "id": "ar_window",
   "lang": "ar",
   "publish_at_utc": "2026-12-21T14:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "6uYw7zZCpuU",
   "instagram_id": "buffer:6b2931426368d570928962d4",
   "meta": {
@@ -5001,7 +5001,8 @@
    }
   },
   "cover_ms": 8700,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-21T14:01"
  },
  {
   "id": "en_ripple",
