@@ -4910,7 +4910,7 @@
   "id": "ar_castle",
   "lang": "ar",
   "publish_at_utc": "2026-12-21T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "B0dACHOK8yM",
   "instagram_id": "buffer:6b28f90274b60a0da1eeb227",
   "meta": {
@@ -4935,7 +4935,8 @@
    }
   },
   "cover_ms": 8900,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-21T10:01"
  },
  {
   "id": "en_window",
