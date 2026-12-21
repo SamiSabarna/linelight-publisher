@@ -4943,7 +4943,7 @@
   "id": "en_window",
   "lang": "en",
   "publish_at_utc": "2026-12-21T13:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b29231e4241eed151a1ac75",
   "meta": {
@@ -4968,7 +4968,8 @@
    }
   },
   "cover_ms": 8700,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-21T13:01"
  },
  {
   "id": "ar_window",
