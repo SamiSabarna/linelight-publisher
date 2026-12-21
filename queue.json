@@ -5075,7 +5075,7 @@
   "id": "en_bend",
   "lang": "en",
   "publish_at_utc": "2026-12-21T23:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b29afd30c4260396de15545",
   "meta": {
@@ -5100,7 +5100,8 @@
    }
   },
   "cover_ms": 8100,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-21T23:01"
  },
  {
   "id": "ar_bend",
