@@ -5042,7 +5042,7 @@
   "id": "ar_ripple",
   "lang": "ar",
   "publish_at_utc": "2026-12-21T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "2UANSdHCJtY",
   "instagram_id": "buffer:6b2969727b445fa26107ac84",
   "meta": {
@@ -5067,7 +5067,8 @@
    }
   },
   "cover_ms": 8500,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-21T18:01"
  },
  {
   "id": "en_bend",
