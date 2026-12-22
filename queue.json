@@ -5174,7 +5174,7 @@
   "id": "ar_trail",
   "lang": "ar",
   "publish_at_utc": "2026-12-22T14:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "qAleqQM5i50",
   "instagram_id": "buffer:6b2a831fcbde3cf6868df47b",
   "meta": {
@@ -5199,7 +5199,8 @@
    }
   },
   "cover_ms": 8900,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-22T14:03"
  },
  {
   "id": "en_glasses",
