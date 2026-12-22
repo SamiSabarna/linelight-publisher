@@ -5240,7 +5240,7 @@
   "id": "ar_glasses",
   "lang": "ar",
   "publish_at_utc": "2026-12-22T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "kh3_0fHFvio",
   "instagram_id": "buffer:6b2abaf5fa9d6c9e04986951",
   "meta": {
@@ -5265,7 +5265,8 @@
    }
   },
   "cover_ms": 7900,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-22T18:01"
  },
  {
   "id": "en_call",
