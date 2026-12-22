@@ -5241,7 +5241,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-22T18:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "kh3_0fHFvio",
   "instagram_id": "",
   "meta": {
    "text": "العالمُ نفسه، بعدسةٍ جديدة.",
@@ -5264,7 +5264,8 @@
     ]
    }
   },
-  "cover_ms": 7900
+  "cover_ms": 7900,
+  "fails": {}
  },
  {
   "id": "en_call",
