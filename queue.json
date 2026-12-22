@@ -5141,7 +5141,7 @@
   "id": "en_trail",
   "lang": "en",
   "publish_at_utc": "2026-12-22T13:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b2a749e28707afd79db2628",
   "meta": {
@@ -5166,7 +5166,8 @@
    }
   },
   "cover_ms": 8900,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-22T13:01"
  },
  {
   "id": "ar_trail",
