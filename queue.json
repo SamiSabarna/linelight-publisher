@@ -5439,7 +5439,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-23T18:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "nmnOxkYvsc8",
   "instagram_id": "",
   "meta": {
    "text": "بعضُ الأنوار لا تظهر إلا في الظلام.",
@@ -5462,7 +5462,8 @@
     ]
    }
   },
-  "cover_ms": 8500
+  "cover_ms": 8500,
+  "fails": {}
  },
  {
   "id": "en_ideas",
