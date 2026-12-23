@@ -5307,7 +5307,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-23T10:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "xFVGadiTzNg",
   "instagram_id": "",
   "meta": {
    "text": "اتّصلْ بمَن ربّاك، اليوم.",
@@ -5330,7 +5330,8 @@
     ]
    }
   },
-  "cover_ms": 8300
+  "cover_ms": 8300,
+  "fails": {}
  },
  {
   "id": "en_feathers",
