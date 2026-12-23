@@ -5438,7 +5438,7 @@
   "id": "ar_stars",
   "lang": "ar",
   "publish_at_utc": "2026-12-23T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "nmnOxkYvsc8",
   "instagram_id": "buffer:6b2c0c70bec2c2a8542f27aa",
   "meta": {
@@ -5463,7 +5463,8 @@
    }
   },
   "cover_ms": 8500,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-23T18:01"
  },
  {
   "id": "en_ideas",
