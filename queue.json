@@ -5306,7 +5306,7 @@
   "id": "ar_call",
   "lang": "ar",
   "publish_at_utc": "2026-12-23T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "xFVGadiTzNg",
   "instagram_id": "buffer:6b2b9bebd2c51bc38257044b",
   "meta": {
@@ -5331,7 +5331,8 @@
    }
   },
   "cover_ms": 8300,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-23T10:01"
  },
  {
   "id": "en_feathers",
