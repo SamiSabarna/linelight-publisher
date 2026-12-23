@@ -5015,7 +5015,8 @@
   },
   "cover_ms": 8700,
   "fails": {},
-  "posted_at": "2026-12-21T14:01"
+  "posted_at": "2026-12-21T14:01",
+  "release_deleted": true
  },
  {
   "id": "en_ripple",
