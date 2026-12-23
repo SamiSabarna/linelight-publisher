@@ -5373,7 +5373,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-23T14:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "l7TLlqDrWw8",
   "instagram_id": "",
   "meta": {
    "text": "الكلمةُ تطير، ولا تعود.",
@@ -5396,7 +5396,8 @@
     ]
    }
   },
-  "cover_ms": 2600
+  "cover_ms": 2600,
+  "fails": {}
  },
  {
   "id": "en_stars",
