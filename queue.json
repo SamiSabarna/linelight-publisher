@@ -5339,7 +5339,7 @@
   "id": "en_feathers",
   "lang": "en",
   "publish_at_utc": "2026-12-23T13:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b2bc6214433b48641eb12de",
   "meta": {
@@ -5364,7 +5364,8 @@
    }
   },
   "cover_ms": 2600,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-23T13:01"
  },
  {
   "id": "ar_feathers",
