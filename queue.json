@@ -5504,7 +5504,7 @@
   "id": "ar_ideas",
   "lang": "ar",
   "publish_at_utc": "2026-12-24T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "H3qfAMUb-_Q",
   "instagram_id": "buffer:6b2ced74a67e7d5caa84be4f",
   "meta": {
@@ -5529,7 +5529,8 @@
    }
   },
   "cover_ms": 8900,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-24T10:01"
  },
  {
   "id": "en_cocoon",
