@@ -5637,7 +5637,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-24T18:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "fBPgigyOO7o",
   "instagram_id": "",
   "meta": {
    "text": "إن ظلّ خطُّ النهاية يبتعد، فاستمتعْ بالطريق.",
@@ -5660,7 +5660,8 @@
     ]
    }
   },
-  "cover_ms": 8900
+  "cover_ms": 8900,
+  "fails": {}
  },
  {
   "id": "en_eraser",
