@@ -5636,7 +5636,7 @@
   "id": "ar_finish",
   "lang": "ar",
   "publish_at_utc": "2026-12-24T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "fBPgigyOO7o",
   "instagram_id": "buffer:6b2d5dfabc1a406ff0b3ff6b",
   "meta": {
@@ -5661,7 +5661,8 @@
    }
   },
   "cover_ms": 8900,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-24T18:01"
  },
  {
   "id": "en_eraser",
