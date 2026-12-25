@@ -5801,7 +5801,7 @@
   "id": "en_inner",
   "lang": "en",
   "publish_at_utc": "2026-12-25T17:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b2ea15e20526577bb6b91f4",
   "meta": {
@@ -5826,7 +5826,8 @@
    }
   },
   "cover_ms": 5200,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-25T17:01"
  },
  {
   "id": "ar_inner",
