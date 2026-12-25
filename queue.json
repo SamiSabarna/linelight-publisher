@@ -5834,7 +5834,7 @@
   "id": "ar_inner",
   "lang": "ar",
   "publish_at_utc": "2026-12-25T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "h1ZPRMBLozI",
   "instagram_id": "buffer:6b2eaf6e6a8dfd2bf7dfa1cf",
   "meta": {
@@ -5859,7 +5859,8 @@
    }
   },
   "cover_ms": 5200,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-25T18:01"
  },
  {
   "id": "en_dandelion",
