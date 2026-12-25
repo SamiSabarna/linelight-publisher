@@ -5769,7 +5769,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-25T14:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "jwqzY2dS2_I",
   "instagram_id": "",
   "meta": {
    "text": "الانشغالُ ليس كالتقدّم.",
@@ -5792,7 +5792,8 @@
     ]
    }
   },
-  "cover_ms": 8700
+  "cover_ms": 8700,
+  "fails": {}
  },
  {
   "id": "en_inner",
