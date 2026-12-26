@@ -5933,7 +5933,7 @@
   "id": "en_twopots",
   "lang": "en",
   "publish_at_utc": "2026-12-26T13:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b2fbaa76a8dfd2bf738414a",
   "meta": {
@@ -5958,7 +5958,8 @@
    }
   },
   "cover_ms": 6900,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-26T13:01"
  },
  {
   "id": "ar_twopots",
