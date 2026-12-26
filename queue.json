@@ -6032,7 +6032,7 @@
   "id": "ar_archer",
   "lang": "ar",
   "publish_at_utc": "2026-12-26T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "EAxn5Wx37-k",
   "instagram_id": "buffer:6b3000ef2b0a8710745ef57c",
   "meta": {
@@ -6057,7 +6057,8 @@
    }
   },
   "cover_ms": 8100,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-26T18:01"
  },
  {
   "id": "en_tide",
