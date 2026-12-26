@@ -5900,7 +5900,7 @@
   "id": "ar_dandelion",
   "lang": "ar",
   "publish_at_utc": "2026-12-26T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "taCZ12ACkiw",
   "instagram_id": "buffer:6b2f907b20526577bbba93b6",
   "meta": {
@@ -5925,7 +5925,8 @@
    }
   },
   "cover_ms": 8900,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-26T10:01"
  },
  {
   "id": "en_twopots",
