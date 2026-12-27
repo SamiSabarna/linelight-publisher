@@ -6230,7 +6230,7 @@
   "id": "ar_escalator",
   "lang": "ar",
   "publish_at_utc": "2026-12-27T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "7wsj9FwwxRM",
   "instagram_id": "buffer:6b31526f4276e63d63a27a56",
   "meta": {
@@ -6255,7 +6255,8 @@
    }
   },
   "cover_ms": 8700,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-27T18:01"
  },
  {
   "id": "en_web",
