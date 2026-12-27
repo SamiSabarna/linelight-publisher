@@ -6165,7 +6165,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-27T14:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "gYsfTmr4OEE",
   "instagram_id": "",
   "meta": {
    "text": "طلبُ المساعدة نوعٌ من القوّة.",
@@ -6188,7 +6188,8 @@
     ]
    }
   },
-  "cover_ms": 8700
+  "cover_ms": 8700,
+  "fails": {}
  },
  {
   "id": "en_escalator",
