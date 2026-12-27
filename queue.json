@@ -6098,7 +6098,7 @@
   "id": "ar_tide",
   "lang": "ar",
   "publish_at_utc": "2026-12-27T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "Y0VCW_9gWRM",
   "instagram_id": "buffer:6b30e1ebcd21efd2627f0914",
   "meta": {
@@ -6123,7 +6123,8 @@
    }
   },
   "cover_ms": 8600,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-27T10:01"
  },
  {
   "id": "en_buoy",
