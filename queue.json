@@ -6099,7 +6099,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-27T10:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "Y0VCW_9gWRM",
   "instagram_id": "",
   "meta": {
    "text": "الجَزْرُ لا يدوم، فجهِّزْ قاربك.",
@@ -6122,7 +6122,8 @@
     ]
    }
   },
-  "cover_ms": 8600
+  "cover_ms": 8600,
+  "fails": {}
  },
  {
   "id": "en_buoy",
