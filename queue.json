@@ -6131,7 +6131,7 @@
   "id": "en_buoy",
   "lang": "en",
   "publish_at_utc": "2026-12-27T13:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b310c187ef1858d8518a345",
   "meta": {
@@ -6156,7 +6156,8 @@
    }
   },
   "cover_ms": 8700,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-27T13:01"
  },
  {
   "id": "ar_buoy",
