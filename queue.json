@@ -5873,7 +5873,8 @@
   },
   "cover_ms": 5200,
   "fails": {},
-  "posted_at": "2026-12-25T18:01"
+  "posted_at": "2026-12-25T18:01",
+  "release_deleted": true
  },
  {
   "id": "en_dandelion",
