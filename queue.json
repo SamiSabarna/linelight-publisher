@@ -6362,7 +6362,7 @@
   "id": "ar_wick",
   "lang": "ar",
   "publish_at_utc": "2026-12-28T14:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "n1oYhWLCkc8",
   "instagram_id": "buffer:6b326bb39805f48aad2accaa",
   "meta": {
@@ -6387,7 +6387,8 @@
    }
   },
   "cover_ms": 8100,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-28T14:01"
  },
  {
   "id": "en_treetop",
