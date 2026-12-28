@@ -6329,7 +6329,7 @@
   "id": "en_wick",
   "lang": "en",
   "publish_at_utc": "2026-12-28T13:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b325da42947d6042060fbfe",
   "meta": {
@@ -6354,7 +6354,8 @@
    }
   },
   "cover_ms": 8100,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-28T13:01"
  },
  {
   "id": "ar_wick",
