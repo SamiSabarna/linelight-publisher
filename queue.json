@@ -6297,7 +6297,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-28T10:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "Hs-IlqW9vIY",
   "instagram_id": "",
   "meta": {
    "text": "تمزَّقَ ما بنيت؟ انسِجْهُ من جديد.",
@@ -6320,7 +6320,8 @@
     ]
    }
   },
-  "cover_ms": 8300
+  "cover_ms": 8300,
+  "fails": {}
  },
  {
   "id": "en_wick",
