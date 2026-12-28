@@ -6395,7 +6395,7 @@
   "id": "en_treetop",
   "lang": "en",
   "publish_at_utc": "2026-12-28T17:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b3295e5308dc3a0c62fac76",
   "meta": {
@@ -6420,7 +6420,8 @@
    }
   },
   "cover_ms": 6400,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-28T17:01"
  },
  {
   "id": "ar_treetop",
