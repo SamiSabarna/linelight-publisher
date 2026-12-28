@@ -6428,7 +6428,7 @@
   "id": "ar_treetop",
   "lang": "ar",
   "publish_at_utc": "2026-12-28T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "FVto0g_Pgw8",
   "instagram_id": "buffer:6b32a3f761da62bb5d20c363",
   "meta": {
@@ -6453,7 +6453,8 @@
    }
   },
   "cover_ms": 6400,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-28T18:01"
  },
  {
   "id": "en_jenga",
