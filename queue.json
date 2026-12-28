@@ -6296,7 +6296,7 @@
   "id": "ar_web",
   "lang": "ar",
   "publish_at_utc": "2026-12-28T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "Hs-IlqW9vIY",
   "instagram_id": "buffer:6b3233871ba997d5163d9eeb",
   "meta": {
@@ -6321,7 +6321,8 @@
    }
   },
   "cover_ms": 8300,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-28T10:01"
  },
  {
   "id": "en_wick",
