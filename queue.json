@@ -6561,7 +6561,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-29T14:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "aJI2Ys4rgRc",
   "instagram_id": "",
   "meta": {
    "text": "تدرَّبْ في الظلّ، لتلمعَ في الضوء.",
@@ -6584,7 +6584,8 @@
     ]
    }
   },
-  "cover_ms": 8300
+  "cover_ms": 8300,
+  "fails": {}
  },
  {
   "id": "en_starfish",
