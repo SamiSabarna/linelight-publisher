@@ -6494,7 +6494,7 @@
   "id": "ar_jenga",
   "lang": "ar",
   "publish_at_utc": "2026-12-29T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "0lroJASaq6M",
   "instagram_id": "buffer:6b33861ff01cea63a0f06036",
   "meta": {
@@ -6519,7 +6519,8 @@
    }
   },
   "cover_ms": 8100,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-29T10:06"
  },
  {
   "id": "en_train",
