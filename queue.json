@@ -6495,7 +6495,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-29T10:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "0lroJASaq6M",
   "instagram_id": "",
   "meta": {
    "text": "عادةٌ واحدةٌ سيّئة قد تهزّ كلَّ شيء.",
@@ -6518,7 +6518,8 @@
     ]
    }
   },
-  "cover_ms": 8100
+  "cover_ms": 8100,
+  "fails": {}
  },
  {
   "id": "en_train",
