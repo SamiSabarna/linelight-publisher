@@ -6528,7 +6528,7 @@
   "id": "en_train",
   "lang": "en",
   "publish_at_utc": "2026-12-29T13:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b33af2183506ddaddba6e3a",
   "meta": {
@@ -6553,7 +6553,8 @@
    }
   },
   "cover_ms": 8300,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-29T13:01"
  },
  {
   "id": "ar_train",
