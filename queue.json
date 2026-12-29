@@ -6560,7 +6560,7 @@
   "id": "ar_train",
   "lang": "ar",
   "publish_at_utc": "2026-12-29T14:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "aJI2Ys4rgRc",
   "instagram_id": "buffer:6b33bd2ff825697b22424053",
   "meta": {
@@ -6585,7 +6585,8 @@
    }
   },
   "cover_ms": 8300,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-29T14:01"
  },
  {
   "id": "en_starfish",
