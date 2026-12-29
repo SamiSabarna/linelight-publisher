@@ -6626,7 +6626,7 @@
   "id": "ar_starfish",
   "lang": "ar",
   "publish_at_utc": "2026-12-29T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "29uHlUjWRUk",
   "instagram_id": "buffer:6b33f5718c7ad6599fdfff97",
   "meta": {
@@ -6651,7 +6651,8 @@
    }
   },
   "cover_ms": 8300,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-29T18:01"
  },
  {
   "id": "en_company",
