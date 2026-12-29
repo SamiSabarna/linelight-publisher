@@ -6627,7 +6627,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-29T18:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "29uHlUjWRUk",
   "instagram_id": "",
   "meta": {
    "text": "لن تساعد الجميع، لكنك تستطيع أن تساعد واحدًا.",
@@ -6650,7 +6650,8 @@
     ]
    }
   },
-  "cover_ms": 8300
+  "cover_ms": 8300,
+  "fails": {}
  },
  {
   "id": "en_company",
