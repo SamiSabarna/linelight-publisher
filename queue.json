@@ -6758,7 +6758,7 @@
   "id": "ar_breathe",
   "lang": "ar",
   "publish_at_utc": "2026-12-30T14:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "41_5HquxPJo",
   "instagram_id": "buffer:6b350eaf2d966fc1e3a2de1b",
   "meta": {
@@ -6783,7 +6783,8 @@
    }
   },
   "cover_ms": 4200,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-30T14:01"
  },
  {
   "id": "en_row",
