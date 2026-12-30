@@ -6825,7 +6825,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-30T18:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "XqUO6b_tGTU",
   "instagram_id": "",
   "meta": {
    "text": "جدِّفوا معًا، وإلا دُرتم في مكانكم.",
@@ -6848,7 +6848,8 @@
     ]
    }
   },
-  "cover_ms": 8700
+  "cover_ms": 8700,
+  "fails": {}
  },
  {
   "id": "en_fledgling",
