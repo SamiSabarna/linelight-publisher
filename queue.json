@@ -6824,7 +6824,7 @@
   "id": "ar_row",
   "lang": "ar",
   "publish_at_utc": "2026-12-30T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "XqUO6b_tGTU",
   "instagram_id": "buffer:6b3546fbbb0f54f22d6d9250",
   "meta": {
@@ -6849,7 +6849,8 @@
    }
   },
   "cover_ms": 8700,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-30T18:01"
  },
  {
   "id": "en_fledgling",
