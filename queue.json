@@ -6302,7 +6302,8 @@
   },
   "cover_ms": 8300,
   "fails": {},
-  "posted_at": "2026-12-27T23:01"
+  "posted_at": "2026-12-27T23:01",
+  "release_deleted": true
  },
  {
   "id": "ar_web",
