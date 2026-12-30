@@ -6759,7 +6759,7 @@
   "lang": "ar",
   "publish_at_utc": "2026-12-30T14:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "41_5HquxPJo",
   "instagram_id": "",
   "meta": {
    "text": "تنفّسْ أولًا، ثم قرّر.",
@@ -6782,7 +6782,8 @@
     ]
    }
   },
-  "cover_ms": 4200
+  "cover_ms": 4200,
+  "fails": {}
  },
  {
   "id": "en_row",
