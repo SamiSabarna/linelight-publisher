@@ -6923,7 +6923,7 @@
   "id": "en_autumn",
   "lang": "en",
   "publish_at_utc": "2026-12-31T13:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b36522abb0f54f22dde1fa3",
   "meta": {
@@ -6948,7 +6948,8 @@
    }
   },
   "cover_ms": 8500,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-31T13:01"
  },
  {
   "id": "ar_autumn",
