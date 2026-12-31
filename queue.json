@@ -7025,7 +7025,7 @@
   "id": "ar_tomorrow",
   "lang": "ar",
   "publish_at_utc": "2026-12-31T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "HHWPB53RvC0",
   "instagram_id": "buffer:6b36986b1ce30ac4b79b44b9",
   "meta": {
@@ -7050,7 +7050,8 @@
    }
   },
   "cover_ms": 5100,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-31T18:01"
  },
  {
   "id": "en_river",
