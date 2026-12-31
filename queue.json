@@ -6890,7 +6890,7 @@
   "id": "ar_fledgling",
   "lang": "ar",
   "publish_at_utc": "2026-12-31T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "utzOj-RhGn4",
   "instagram_id": "buffer:6b36280abb0f54f22dcb00e3",
   "meta": {
@@ -6915,7 +6915,8 @@
    }
   },
   "cover_ms": 8700,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2026-12-31T10:01"
  },
  {
   "id": "en_autumn",
