@@ -7158,7 +7158,7 @@
   "lang": "ar",
   "publish_at_utc": "2027-01-01T14:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "dxccd2PsUhE",
   "instagram_id": "",
   "meta": {
    "text": "ابنِ جسورًا، لا جدرانًا.",
@@ -7181,7 +7181,8 @@
     ]
    }
   },
-  "cover_ms": 8500
+  "cover_ms": 8500,
+  "fails": {}
  },
  {
   "id": "en_swing",
