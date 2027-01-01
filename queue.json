@@ -7227,7 +7227,7 @@
   "id": "ar_swing",
   "lang": "ar",
   "publish_at_utc": "2027-01-01T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "1wYcf_hO9_E",
   "instagram_id": "buffer:6b37e9eb392b2fb2d3d3b2db",
   "meta": {
@@ -7252,7 +7252,8 @@
    }
   },
   "cover_ms": 8300,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2027-01-01T18:01"
  },
  {
   "id": "en_sorry",
