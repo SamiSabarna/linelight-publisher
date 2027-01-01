@@ -7091,7 +7091,7 @@
   "id": "ar_river",
   "lang": "ar",
   "publish_at_utc": "2027-01-01T10:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "NEPKL2eOzaQ",
   "instagram_id": "buffer:6b37795f7dc5efb273265157",
   "meta": {
@@ -7116,7 +7116,8 @@
    }
   },
   "cover_ms": 5400,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2027-01-01T10:01"
  },
  {
   "id": "en_connect",
