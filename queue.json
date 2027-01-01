@@ -7092,7 +7092,7 @@
   "lang": "ar",
   "publish_at_utc": "2027-01-01T10:00",
   "status": "pending",
-  "youtube_id": "",
+  "youtube_id": "NEPKL2eOzaQ",
   "instagram_id": "",
   "meta": {
    "text": "إن لم تستطع إزاحة الصخرة، فالتفَّ حولها.",
@@ -7115,7 +7115,8 @@
     ]
    }
   },
-  "cover_ms": 5400
+  "cover_ms": 5400,
+  "fails": {}
  },
  {
   "id": "en_connect",
