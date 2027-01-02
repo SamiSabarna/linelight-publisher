@@ -6929,7 +6929,8 @@
   },
   "cover_ms": 8700,
   "fails": {},
-  "posted_at": "2026-12-31T10:01"
+  "posted_at": "2026-12-31T10:01",
+  "release_deleted": true
  },
  {
   "id": "en_autumn",
