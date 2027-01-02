@@ -7424,7 +7424,7 @@
   "id": "ar_hello",
   "lang": "ar",
   "publish_at_utc": "2027-01-02T18:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "of9PEjGc-ls",
   "instagram_id": "buffer:6b393b628cfcedbdef451b47",
   "meta": {
@@ -7449,7 +7449,8 @@
    }
   },
   "cover_ms": 8500,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2027-01-02T18:01"
  },
  {
   "id": "en_marks",
