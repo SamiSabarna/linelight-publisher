@@ -7325,7 +7325,7 @@
   "id": "en_wheat",
   "lang": "en",
   "publish_at_utc": "2027-01-02T13:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b38f50b6f411e80c70ed6e7",
   "meta": {
@@ -7350,7 +7350,8 @@
    }
   },
   "cover_ms": 8100,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2027-01-02T13:01"
  },
  {
   "id": "ar_wheat",
