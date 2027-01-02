@@ -7391,7 +7391,7 @@
   "id": "en_hello",
   "lang": "en",
   "publish_at_utc": "2027-01-02T17:00",
-  "status": "pending",
+  "status": "posted",
   "youtube_id": "",
   "instagram_id": "buffer:6b392d5a392b2fb2d36413d4",
   "meta": {
@@ -7416,7 +7416,8 @@
    }
   },
   "cover_ms": 8500,
-  "fails": {}
+  "fails": {},
+  "posted_at": "2027-01-02T17:01"
  },
  {
   "id": "ar_hello",
